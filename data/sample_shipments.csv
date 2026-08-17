@@ -1,0 +1,801 @@
+po_number,supplier,product_category,order_date,expected_delivery_date,actual_delivery_date,ordered_qty,received_qty,agreed_unit_price,invoiced_unit_price,currency,injected_exception_type
+PO-202600001,Rheinland Components AG,RFID Modules,2026-06-11,2026-06-24,2026-06-24,101,101,63.68,63.68,EUR,No Exception
+PO-202600002,Danube Packaging Solutions,Vehicle ID Tags,2026-04-17,2026-04-29,2026-04-29,1259,1070,37.31,37.31,EUR,Quantity Mismatch
+PO-202600003,Pacific Textiles Ltd,Connectors,2026-05-09,2026-05-25,2026-05-25,1516,1516,56.12,56.12,EUR,No Exception
+PO-202600004,Rheinland Components AG,Housing Components,2026-05-05,2026-05-23,2026-05-23,1707,1707,74.22,74.22,EUR,No Exception
+PO-202600005,Nordic Parts Supply,RFID Modules,2026-06-20,2026-07-10,2026-07-10,619,619,15.33,15.33,EUR,No Exception
+PO-202600006,Baltic Steel Works,Mounting Hardware,2026-06-14,2026-06-26,2026-06-26,828,828,10.48,10.48,EUR,No Exception
+PO-202600007,Baltic Steel Works,Control Boards,2026-07-04,2026-07-15,2026-07-20,1544,1775,40.4,42.82,EUR,Multiple
+PO-202600008,Anatolia Trading Co,RFID Modules,2026-04-22,2026-05-08,2026-05-08,1492,1492,8.24,8.24,EUR,No Exception
+PO-202600009,Nordic Parts Supply,Sensor Units,2026-05-22,2026-06-08,2026-06-08,1824,1824,10.83,10.83,EUR,No Exception
+PO-202600010,BlueHarbor Freight,Sensor Units,2026-04-17,2026-05-08,2026-05-08,777,777,19.78,19.78,EUR,No Exception
+PO-202600011,Danube Packaging Solutions,Cable Assemblies,2026-05-04,2026-05-21,2026-05-21,384,384,40.64,40.64,EUR,No Exception
+PO-202600012,Ostsee Maritime Services,Mounting Hardware,2026-05-30,2026-06-19,2026-07-02,1776,1776,65.89,65.89,EUR,Delay
+PO-202600013,Nordic Parts Supply,Cable Assemblies,2026-04-17,2026-04-29,2026-04-29,482,482,77.83,77.83,EUR,No Exception
+PO-202600014,Rheinland Components AG,Mounting Hardware,2026-05-02,2026-05-27,2026-05-27,860,860,75.49,75.49,EUR,No Exception
+PO-202600015,Baltic Steel Works,Housing Components,2026-06-12,2026-06-26,2026-06-26,555,555,63.96,63.96,EUR,No Exception
+PO-202600016,Danube Packaging Solutions,Connectors,2026-06-03,2026-06-25,2026-06-25,791,791,20.59,20.59,EUR,No Exception
+PO-202600017,Baltic Steel Works,RFID Modules,2026-05-04,2026-05-16,2026-05-16,1597,1724,6.39,6.39,EUR,Quantity Mismatch
+PO-202600018,Anatolia Trading Co,Vehicle ID Tags,2026-06-07,2026-06-29,2026-06-29,831,831,51.66,51.66,EUR,No Exception
+PO-202600019,Nordic Parts Supply,RFID Modules,2026-06-26,2026-07-09,2026-07-09,1446,1446,75.5,75.5,EUR,No Exception
+PO-202600020,Rheinland Components AG,RFID Modules,2026-04-15,2026-05-04,2026-05-04,940,940,15.55,18.66,EUR,Price Variance
+PO-202600021,Rheinland Components AG,Control Boards,2026-06-26,2026-07-15,2026-07-15,1773,1773,55.21,55.21,EUR,No Exception
+PO-202600022,Nordwind Logistik GmbH,Control Boards,2026-06-16,2026-07-01,2026-07-01,1154,1154,81.16,81.16,EUR,No Exception
+PO-202600023,Anatolia Trading Co,Cable Assemblies,2026-05-15,2026-06-09,2026-06-09,89,89,11.73,11.73,EUR,No Exception
+PO-202600024,BlueHarbor Freight,Connectors,2026-04-28,2026-05-09,2026-05-09,543,543,74.94,74.94,EUR,No Exception
+PO-202600025,Danube Packaging Solutions,Housing Components,2026-07-10,2026-07-22,2026-08-11,1607,1365,46.45,49.24,EUR,Multiple
+PO-202600026,Pacific Textiles Ltd,Mounting Hardware,2026-05-15,2026-05-31,2026-05-31,1952,1952,46.99,46.99,EUR,No Exception
+PO-202600027,Danube Packaging Solutions,Connectors,2026-04-23,2026-05-15,2026-05-15,1425,1425,56.11,56.11,EUR,No Exception
+PO-202600028,Baltic Steel Works,Cable Assemblies,2026-04-23,2026-05-06,2026-05-06,557,557,21.04,21.04,EUR,No Exception
+PO-202600029,Pacific Textiles Ltd,RFID Modules,2026-06-30,2026-07-17,2026-07-17,64,64,8.36,8.36,EUR,No Exception
+PO-202600030,Anatolia Trading Co,Connectors,2026-06-08,2026-06-19,2026-06-19,1810,1810,29.76,29.76,EUR,No Exception
+PO-202600031,Baltic Steel Works,Connectors,2026-06-26,2026-07-12,2026-07-12,1154,1154,13.42,13.42,EUR,No Exception
+PO-202600032,BlueHarbor Freight,RFID Modules,2026-06-19,2026-07-06,2026-07-06,1656,1656,41.52,41.52,EUR,No Exception
+PO-202600033,Nordwind Logistik GmbH,RFID Modules,2026-06-02,2026-06-25,2026-06-25,775,775,37.45,37.45,EUR,No Exception
+PO-202600034,BlueHarbor Freight,Cable Assemblies,2026-07-11,2026-07-22,2026-07-22,874,874,62.58,62.58,EUR,No Exception
+PO-202600035,Alpine Precision Manufacturing,Cable Assemblies,2026-05-19,2026-06-04,2026-06-04,439,403,46.74,46.74,EUR,Quantity Mismatch
+PO-202600036,BlueHarbor Freight,Vehicle ID Tags,2026-06-03,2026-06-15,2026-06-15,957,957,69.16,69.16,EUR,No Exception
+PO-202600037,Rheinland Components AG,Housing Components,2026-06-28,2026-07-08,2026-07-08,241,241,78.93,78.93,EUR,No Exception
+PO-202600038,Nordwind Logistik GmbH,Sensor Units,2026-06-09,2026-07-04,2026-07-04,1035,1035,20.13,20.13,EUR,No Exception
+PO-202600039,Alpine Precision Manufacturing,Mounting Hardware,2026-07-01,2026-07-23,2026-07-23,54,54,83.79,83.79,EUR,No Exception
+PO-202600040,Danube Packaging Solutions,Connectors,2026-06-05,2026-06-28,2026-06-28,1476,1476,81.48,81.48,EUR,No Exception
+PO-202600041,Baltic Steel Works,Vehicle ID Tags,2026-06-17,2026-07-01,2026-07-01,438,438,26.98,26.98,EUR,No Exception
+PO-202600042,Danube Packaging Solutions,Sensor Units,2026-04-19,2026-05-09,2026-05-09,167,167,6.64,6.64,EUR,No Exception
+PO-202600043,Baltic Steel Works,RFID Modules,2026-05-05,2026-05-16,2026-05-16,1090,1090,9.11,9.11,EUR,No Exception
+PO-202600044,Pacific Textiles Ltd,Vehicle ID Tags,2026-05-11,2026-05-28,2026-05-28,876,876,12.39,12.39,EUR,No Exception
+PO-202600045,Nordic Parts Supply,Mounting Hardware,2026-04-22,2026-05-04,2026-05-04,908,908,56.73,56.73,EUR,No Exception
+PO-202600046,Ostsee Maritime Services,Sensor Units,2026-05-05,2026-05-21,2026-05-21,1421,1421,61.59,61.59,EUR,No Exception
+PO-202600047,BlueHarbor Freight,Vehicle ID Tags,2026-04-24,2026-05-13,2026-05-13,986,986,28.58,28.58,EUR,No Exception
+PO-202600048,BlueHarbor Freight,Cable Assemblies,2026-05-10,2026-06-03,2026-06-03,1322,1322,84.87,84.87,EUR,No Exception
+PO-202600049,Pacific Textiles Ltd,Control Boards,2026-06-11,2026-06-29,2026-06-29,321,321,79.49,79.49,EUR,No Exception
+PO-202600050,Anatolia Trading Co,Vehicle ID Tags,2026-05-17,2026-06-05,2026-06-05,373,373,38.65,38.65,EUR,No Exception
+PO-202600051,Rheinland Components AG,Mounting Hardware,2026-05-18,2026-06-06,2026-06-06,1958,1958,57.23,57.23,EUR,No Exception
+PO-202600052,Anatolia Trading Co,Mounting Hardware,2026-05-03,2026-05-16,2026-05-16,1872,1872,11.33,11.33,EUR,No Exception
+PO-202600053,Anatolia Trading Co,Connectors,2026-05-09,2026-05-25,2026-05-25,1519,1519,30.79,30.79,EUR,No Exception
+PO-202600054,Nordic Parts Supply,Sensor Units,2026-07-08,2026-07-26,2026-08-06,1904,1428,77.42,68.13,EUR,Multiple
+PO-202600055,Ostsee Maritime Services,Vehicle ID Tags,2026-06-12,2026-06-30,2026-06-30,380,380,63.65,63.65,EUR,No Exception
+PO-202600056,Rheinland Components AG,Vehicle ID Tags,2026-06-08,2026-06-21,2026-06-21,204,204,80.47,80.47,EUR,No Exception
+PO-202600057,Nordwind Logistik GmbH,Mounting Hardware,2026-04-30,2026-05-21,2026-05-21,1242,1242,48.08,48.08,EUR,No Exception
+PO-202600058,Nordwind Logistik GmbH,Control Boards,2026-06-19,2026-07-10,2026-07-10,1891,1891,79.48,79.48,EUR,No Exception
+PO-202600059,Rheinland Components AG,Housing Components,2026-04-29,2026-05-15,2026-05-22,1446,1229,23.09,21.7,EUR,Multiple
+PO-202600060,Ostsee Maritime Services,Cable Assemblies,2026-05-19,2026-05-29,2026-05-29,417,417,63.27,63.27,EUR,No Exception
+PO-202600061,Pacific Textiles Ltd,Cable Assemblies,2026-07-13,2026-07-31,2026-08-18,376,376,67.46,67.46,EUR,Delay
+PO-202600062,Pacific Textiles Ltd,Cable Assemblies,2026-06-11,2026-07-05,2026-07-05,766,766,27.68,27.68,EUR,No Exception
+PO-202600063,BlueHarbor Freight,Mounting Hardware,2026-06-04,2026-06-14,2026-06-14,1401,1401,18.43,18.43,EUR,No Exception
+PO-202600064,Danube Packaging Solutions,Control Boards,2026-06-15,2026-07-06,2026-07-06,1363,1363,44.53,44.53,EUR,No Exception
+PO-202600065,Baltic Steel Works,Mounting Hardware,2026-06-29,2026-07-09,2026-07-09,286,286,74.86,74.86,EUR,No Exception
+PO-202600066,Nordic Parts Supply,Housing Components,2026-06-23,2026-07-04,2026-07-04,272,272,51.72,51.72,EUR,No Exception
+PO-202600067,Nordwind Logistik GmbH,Housing Components,2026-05-05,2026-05-18,2026-05-18,838,838,76.71,76.71,EUR,No Exception
+PO-202600068,Pacific Textiles Ltd,Control Boards,2026-04-17,2026-04-27,2026-04-27,1114,1114,78.86,78.86,EUR,No Exception
+PO-202600069,Baltic Steel Works,Control Boards,2026-05-13,2026-06-05,2026-06-05,193,193,80.78,80.78,EUR,No Exception
+PO-202600070,Ostsee Maritime Services,Control Boards,2026-05-09,2026-05-22,2026-05-22,1524,1524,76.75,76.75,EUR,No Exception
+PO-202600071,Baltic Steel Works,Mounting Hardware,2026-05-03,2026-05-25,2026-06-09,1477,1255,26.89,32.27,EUR,Multiple
+PO-202600072,Pacific Textiles Ltd,Housing Components,2026-07-08,2026-07-30,2026-07-30,1172,1172,71.28,71.28,EUR,No Exception
+PO-202600073,Danube Packaging Solutions,Connectors,2026-07-02,2026-07-22,2026-07-22,1002,1002,38.95,38.95,EUR,No Exception
+PO-202600074,Baltic Steel Works,Control Boards,2026-05-13,2026-05-28,2026-05-28,1399,1399,9.5,9.5,EUR,No Exception
+PO-202600075,Anatolia Trading Co,Cable Assemblies,2026-06-12,2026-06-24,2026-06-24,1726,1726,81.04,81.04,EUR,No Exception
+PO-202600076,Alpine Precision Manufacturing,RFID Modules,2026-05-20,2026-06-05,2026-06-05,351,351,4.52,4.52,EUR,No Exception
+PO-202600077,Ostsee Maritime Services,Connectors,2026-07-06,2026-07-30,2026-07-30,898,898,75.61,75.61,EUR,No Exception
+PO-202600078,BlueHarbor Freight,Housing Components,2026-05-26,2026-06-17,2026-06-17,549,549,14.67,14.67,EUR,No Exception
+PO-202600079,Alpine Precision Manufacturing,Vehicle ID Tags,2026-05-08,2026-05-25,2026-05-25,410,410,68.84,68.84,EUR,No Exception
+PO-202600080,Alpine Precision Manufacturing,Control Boards,2026-05-07,2026-05-24,2026-05-24,1928,1928,72.49,72.49,EUR,No Exception
+PO-202600081,Ostsee Maritime Services,Connectors,2026-06-04,2026-06-28,2026-06-28,1304,1304,69.74,69.74,EUR,No Exception
+PO-202600082,Pacific Textiles Ltd,Mounting Hardware,2026-05-08,2026-05-23,2026-05-23,1573,1573,73.57,73.57,EUR,No Exception
+PO-202600083,Anatolia Trading Co,Cable Assemblies,2026-06-06,2026-07-01,2026-07-01,1333,1333,22.24,22.24,EUR,No Exception
+PO-202600084,Rheinland Components AG,Sensor Units,2026-07-04,2026-07-22,2026-07-22,737,737,28.88,28.88,EUR,No Exception
+PO-202600085,BlueHarbor Freight,Housing Components,2026-05-20,2026-06-06,2026-06-06,834,834,59.75,59.75,EUR,No Exception
+PO-202600086,Pacific Textiles Ltd,Housing Components,2026-05-04,2026-05-27,2026-05-27,727,727,47.27,47.27,EUR,No Exception
+PO-202600087,Nordwind Logistik GmbH,Housing Components,2026-07-13,2026-08-04,2026-08-04,1903,1903,66.01,66.01,EUR,No Exception
+PO-202600088,Ostsee Maritime Services,Housing Components,2026-05-30,2026-06-24,2026-06-24,62,62,80.28,80.28,EUR,No Exception
+PO-202600089,Nordwind Logistik GmbH,Housing Components,2026-04-23,2026-05-10,2026-05-10,1049,1049,20.6,20.6,EUR,No Exception
+PO-202600090,Rheinland Components AG,Connectors,2026-04-19,2026-05-09,2026-05-09,1419,1419,58.53,58.53,EUR,No Exception
+PO-202600091,Baltic Steel Works,Vehicle ID Tags,2026-04-24,2026-05-08,2026-05-08,1324,1324,46.57,46.57,EUR,No Exception
+PO-202600092,Rheinland Components AG,Vehicle ID Tags,2026-06-10,2026-06-22,2026-06-22,1366,1366,37.86,37.86,EUR,No Exception
+PO-202600093,Nordic Parts Supply,Housing Components,2026-06-25,2026-07-13,2026-07-13,826,826,29.51,29.51,EUR,No Exception
+PO-202600094,BlueHarbor Freight,Connectors,2026-05-22,2026-06-09,2026-06-09,1590,1590,80.97,80.97,EUR,No Exception
+PO-202600095,Nordic Parts Supply,Cable Assemblies,2026-04-20,2026-04-30,2026-04-30,1584,1584,47.0,47.0,EUR,No Exception
+PO-202600096,Pacific Textiles Ltd,Vehicle ID Tags,2026-05-19,2026-05-31,2026-06-10,1649,1649,81.48,81.48,EUR,Delay
+PO-202600097,Baltic Steel Works,Cable Assemblies,2026-07-13,2026-07-27,2026-07-27,538,538,12.91,12.91,EUR,No Exception
+PO-202600098,Baltic Steel Works,RFID Modules,2026-06-01,2026-06-25,2026-06-25,1482,1482,23.64,23.64,EUR,No Exception
+PO-202600099,Ostsee Maritime Services,Housing Components,2026-07-11,2026-07-26,2026-07-26,687,687,11.42,13.7,EUR,Price Variance
+PO-202600100,Pacific Textiles Ltd,RFID Modules,2026-07-01,2026-07-17,2026-07-17,205,205,51.35,51.35,EUR,No Exception
+PO-202600101,Baltic Steel Works,Vehicle ID Tags,2026-04-16,2026-05-05,2026-05-05,1791,1791,58.95,58.95,EUR,No Exception
+PO-202600102,Danube Packaging Solutions,Control Boards,2026-06-18,2026-07-09,2026-07-09,1141,1141,37.84,37.84,EUR,No Exception
+PO-202600103,Ostsee Maritime Services,Control Boards,2026-06-15,2026-06-25,2026-06-25,1789,1789,37.15,37.15,EUR,No Exception
+PO-202600104,Danube Packaging Solutions,Connectors,2026-06-02,2026-06-26,2026-06-26,1498,1498,15.12,18.14,EUR,Price Variance
+PO-202600105,Nordic Parts Supply,Cable Assemblies,2026-05-09,2026-06-02,2026-06-02,942,942,70.62,70.62,EUR,No Exception
+PO-202600106,Alpine Precision Manufacturing,Housing Components,2026-06-11,2026-06-23,2026-06-23,621,621,75.23,75.23,EUR,No Exception
+PO-202600107,Alpine Precision Manufacturing,Cable Assemblies,2026-04-25,2026-05-15,2026-05-15,108,108,43.28,43.28,EUR,No Exception
+PO-202600108,Baltic Steel Works,Mounting Hardware,2026-05-24,2026-06-14,2026-06-14,1683,1683,23.81,23.81,EUR,No Exception
+PO-202600109,Alpine Precision Manufacturing,Connectors,2026-05-25,2026-06-04,2026-06-22,1108,1274,80.72,75.88,EUR,Multiple
+PO-202600110,Ostsee Maritime Services,Cable Assemblies,2026-07-09,2026-08-02,2026-08-02,1673,1673,3.92,3.92,EUR,No Exception
+PO-202600111,Danube Packaging Solutions,Control Boards,2026-07-02,2026-07-21,2026-07-21,1409,1409,50.48,50.48,EUR,No Exception
+PO-202600112,Alpine Precision Manufacturing,Mounting Hardware,2026-05-08,2026-05-31,2026-05-31,1577,1577,47.91,47.91,EUR,No Exception
+PO-202600113,Nordic Parts Supply,RFID Modules,2026-05-30,2026-06-18,2026-06-18,564,564,21.52,21.52,EUR,No Exception
+PO-202600114,Baltic Steel Works,Mounting Hardware,2026-05-01,2026-05-16,2026-05-16,442,442,20.35,20.35,EUR,No Exception
+PO-202600115,Rheinland Components AG,Mounting Hardware,2026-07-06,2026-07-19,2026-07-19,1755,1755,18.51,18.51,EUR,No Exception
+PO-202600116,Nordwind Logistik GmbH,Mounting Hardware,2026-07-02,2026-07-12,2026-07-12,1500,1500,46.57,46.57,EUR,No Exception
+PO-202600117,Nordwind Logistik GmbH,Mounting Hardware,2026-05-11,2026-05-25,2026-05-25,1356,1356,74.15,74.15,EUR,No Exception
+PO-202600118,Nordwind Logistik GmbH,Mounting Hardware,2026-06-11,2026-07-06,2026-07-06,1030,1030,38.84,38.84,EUR,No Exception
+PO-202600119,BlueHarbor Freight,Vehicle ID Tags,2026-06-08,2026-07-03,2026-07-03,283,283,70.32,70.32,EUR,No Exception
+PO-202600120,BlueHarbor Freight,Cable Assemblies,2026-04-28,2026-05-12,2026-05-12,355,355,69.42,69.42,EUR,No Exception
+PO-202600121,Baltic Steel Works,Cable Assemblies,2026-06-22,2026-07-05,2026-07-05,1192,1192,65.57,65.57,EUR,No Exception
+PO-202600122,Baltic Steel Works,Housing Components,2026-06-02,2026-06-24,2026-06-24,972,972,77.45,77.45,EUR,No Exception
+PO-202600123,BlueHarbor Freight,Cable Assemblies,2026-06-24,2026-07-13,2026-07-13,1214,1214,53.73,53.73,EUR,No Exception
+PO-202600124,BlueHarbor Freight,Sensor Units,2026-06-01,2026-06-17,2026-06-17,591,679,56.99,56.99,EUR,Quantity Mismatch
+PO-202600125,Anatolia Trading Co,Vehicle ID Tags,2026-04-15,2026-04-25,2026-04-25,886,886,39.67,39.67,EUR,No Exception
+PO-202600126,Alpine Precision Manufacturing,RFID Modules,2026-05-14,2026-05-31,2026-05-31,640,640,60.82,60.82,EUR,No Exception
+PO-202600127,Baltic Steel Works,Cable Assemblies,2026-04-16,2026-05-03,2026-05-03,1942,1942,24.33,24.33,EUR,No Exception
+PO-202600128,Anatolia Trading Co,Sensor Units,2026-07-07,2026-07-30,2026-07-30,285,285,47.43,47.43,EUR,No Exception
+PO-202600129,Baltic Steel Works,Mounting Hardware,2026-07-03,2026-07-15,2026-07-15,172,172,16.19,16.19,EUR,No Exception
+PO-202600130,Ostsee Maritime Services,Mounting Hardware,2026-06-28,2026-07-22,2026-07-22,304,304,41.17,41.17,EUR,No Exception
+PO-202600131,Nordwind Logistik GmbH,RFID Modules,2026-05-12,2026-06-06,2026-06-19,946,1087,9.14,9.69,EUR,Multiple
+PO-202600132,Nordwind Logistik GmbH,Mounting Hardware,2026-04-20,2026-05-07,2026-05-07,1430,1430,71.47,71.47,EUR,No Exception
+PO-202600133,Alpine Precision Manufacturing,Mounting Hardware,2026-07-03,2026-07-14,2026-07-14,1612,1612,64.89,64.89,EUR,No Exception
+PO-202600134,BlueHarbor Freight,Connectors,2026-07-09,2026-07-24,2026-07-24,1248,1248,38.46,38.46,EUR,No Exception
+PO-202600135,Rheinland Components AG,Control Boards,2026-04-22,2026-05-13,2026-05-13,886,886,30.0,30.0,EUR,No Exception
+PO-202600136,Ostsee Maritime Services,Vehicle ID Tags,2026-05-28,2026-06-20,2026-06-20,1470,1470,43.38,43.38,EUR,No Exception
+PO-202600137,Ostsee Maritime Services,Vehicle ID Tags,2026-04-21,2026-05-15,2026-05-15,230,230,28.45,28.45,EUR,No Exception
+PO-202600138,Baltic Steel Works,Connectors,2026-06-22,2026-07-16,2026-07-16,896,896,6.97,6.97,EUR,No Exception
+PO-202600139,Rheinland Components AG,Mounting Hardware,2026-06-22,2026-07-16,2026-07-16,1606,1606,6.76,6.76,EUR,No Exception
+PO-202600140,Anatolia Trading Co,Vehicle ID Tags,2026-04-26,2026-05-20,2026-05-20,1853,1575,60.11,60.11,EUR,Quantity Mismatch
+PO-202600141,BlueHarbor Freight,Connectors,2026-05-27,2026-06-19,2026-06-19,240,240,21.04,21.04,EUR,No Exception
+PO-202600142,Anatolia Trading Co,Mounting Hardware,2026-06-03,2026-06-16,2026-06-16,1376,1376,71.15,71.15,EUR,No Exception
+PO-202600143,Alpine Precision Manufacturing,Sensor Units,2026-05-08,2026-05-31,2026-05-31,1759,1759,42.31,42.31,EUR,No Exception
+PO-202600144,Rheinland Components AG,RFID Modules,2026-07-02,2026-07-24,2026-07-24,440,440,78.55,78.55,EUR,No Exception
+PO-202600145,Danube Packaging Solutions,Mounting Hardware,2026-05-23,2026-06-10,2026-06-10,1632,1632,67.68,67.68,EUR,No Exception
+PO-202600146,Baltic Steel Works,Connectors,2026-05-04,2026-05-14,2026-05-14,629,629,62.4,62.4,EUR,No Exception
+PO-202600147,Danube Packaging Solutions,Housing Components,2026-06-02,2026-06-16,2026-06-16,964,964,46.93,46.93,EUR,No Exception
+PO-202600148,Pacific Textiles Ltd,Housing Components,2026-06-19,2026-07-13,2026-07-13,1960,1960,29.05,29.05,EUR,No Exception
+PO-202600149,Alpine Precision Manufacturing,Vehicle ID Tags,2026-05-03,2026-05-20,2026-06-04,1803,1947,66.48,62.49,EUR,Multiple
+PO-202600150,BlueHarbor Freight,Connectors,2026-05-13,2026-05-27,2026-05-27,1078,1078,82.14,82.14,EUR,No Exception
+PO-202600151,Rheinland Components AG,RFID Modules,2026-07-13,2026-07-26,2026-07-26,1127,1217,77.61,77.61,EUR,Quantity Mismatch
+PO-202600152,Ostsee Maritime Services,RFID Modules,2026-06-12,2026-07-07,2026-07-07,1650,1650,82.46,82.46,EUR,No Exception
+PO-202600153,Nordic Parts Supply,Connectors,2026-05-24,2026-06-13,2026-06-13,1795,1795,58.13,58.13,EUR,No Exception
+PO-202600154,Anatolia Trading Co,Cable Assemblies,2026-05-31,2026-06-11,2026-06-11,1314,1314,8.14,8.14,EUR,No Exception
+PO-202600155,BlueHarbor Freight,Connectors,2026-04-25,2026-05-07,2026-05-07,938,938,83.21,83.21,EUR,No Exception
+PO-202600156,Anatolia Trading Co,Control Boards,2026-05-05,2026-05-20,2026-05-20,1471,1471,27.21,23.94,EUR,Price Variance
+PO-202600157,Baltic Steel Works,Sensor Units,2026-05-15,2026-06-05,2026-06-05,932,932,14.51,14.51,EUR,No Exception
+PO-202600158,Baltic Steel Works,Cable Assemblies,2026-06-06,2026-06-21,2026-06-21,408,408,9.01,9.01,EUR,No Exception
+PO-202600159,Anatolia Trading Co,Connectors,2026-05-05,2026-05-30,2026-05-30,1919,1919,50.61,50.61,EUR,No Exception
+PO-202600160,Anatolia Trading Co,Sensor Units,2026-05-04,2026-05-22,2026-05-22,1415,1415,3.28,3.28,EUR,No Exception
+PO-202600161,Anatolia Trading Co,Housing Components,2026-04-21,2026-05-03,2026-05-03,954,954,80.48,80.48,EUR,No Exception
+PO-202600162,Ostsee Maritime Services,Connectors,2026-06-10,2026-06-28,2026-06-28,985,985,72.24,72.24,EUR,No Exception
+PO-202600163,Anatolia Trading Co,Mounting Hardware,2026-05-05,2026-05-18,2026-05-18,535,535,33.96,33.96,EUR,No Exception
+PO-202600164,Baltic Steel Works,Vehicle ID Tags,2026-07-05,2026-07-15,2026-07-15,1749,1749,56.8,56.8,EUR,No Exception
+PO-202600165,Pacific Textiles Ltd,Control Boards,2026-07-01,2026-07-26,2026-07-26,1755,1755,77.09,77.09,EUR,No Exception
+PO-202600166,Rheinland Components AG,RFID Modules,2026-04-21,2026-05-08,2026-05-08,1353,1353,18.19,18.19,EUR,No Exception
+PO-202600167,BlueHarbor Freight,Mounting Hardware,2026-05-06,2026-05-17,2026-05-17,682,682,67.56,63.51,EUR,Price Variance
+PO-202600168,Danube Packaging Solutions,Control Boards,2026-06-14,2026-07-04,2026-07-04,1580,1580,36.78,36.78,EUR,No Exception
+PO-202600169,Alpine Precision Manufacturing,Mounting Hardware,2026-05-04,2026-05-22,2026-05-22,1750,1750,16.07,16.07,EUR,No Exception
+PO-202600170,Rheinland Components AG,Cable Assemblies,2026-04-26,2026-05-16,2026-05-16,1697,1697,12.0,12.0,EUR,No Exception
+PO-202600171,Ostsee Maritime Services,Vehicle ID Tags,2026-07-08,2026-07-30,2026-07-30,1782,1782,68.88,68.88,EUR,No Exception
+PO-202600172,Anatolia Trading Co,Housing Components,2026-06-05,2026-06-23,2026-06-23,1148,1148,12.7,12.7,EUR,No Exception
+PO-202600173,Baltic Steel Works,Control Boards,2026-05-27,2026-06-17,2026-06-17,271,271,58.17,58.17,EUR,No Exception
+PO-202600174,Anatolia Trading Co,Housing Components,2026-06-24,2026-07-11,2026-07-11,1376,1376,7.72,7.72,EUR,No Exception
+PO-202600175,Danube Packaging Solutions,Sensor Units,2026-06-26,2026-07-09,2026-07-15,336,252,6.24,5.87,EUR,Multiple
+PO-202600176,Danube Packaging Solutions,Housing Components,2026-05-02,2026-05-24,2026-05-24,979,979,33.11,33.11,EUR,No Exception
+PO-202600177,Nordic Parts Supply,Cable Assemblies,2026-04-23,2026-05-07,2026-05-23,1863,1713,36.73,32.32,EUR,Multiple
+PO-202600178,BlueHarbor Freight,Control Boards,2026-05-23,2026-06-16,2026-06-16,960,960,80.92,80.92,EUR,No Exception
+PO-202600179,BlueHarbor Freight,Connectors,2026-05-23,2026-06-13,2026-06-13,174,174,35.35,35.35,EUR,No Exception
+PO-202600180,Nordwind Logistik GmbH,Vehicle ID Tags,2026-05-27,2026-06-08,2026-06-08,1407,1407,20.0,20.0,EUR,No Exception
+PO-202600181,Pacific Textiles Ltd,RFID Modules,2026-06-19,2026-07-09,2026-07-09,548,548,84.08,84.08,EUR,No Exception
+PO-202600182,Nordic Parts Supply,Sensor Units,2026-06-14,2026-06-30,2026-06-30,1250,1250,20.32,20.32,EUR,No Exception
+PO-202600183,Anatolia Trading Co,Sensor Units,2026-07-12,2026-07-22,2026-07-22,617,709,73.32,73.32,EUR,Quantity Mismatch
+PO-202600184,Baltic Steel Works,Control Boards,2026-04-23,2026-05-06,2026-05-06,1403,1403,73.98,69.54,EUR,Price Variance
+PO-202600185,Alpine Precision Manufacturing,Connectors,2026-05-21,2026-05-31,2026-06-19,406,304,24.39,21.46,EUR,Multiple
+PO-202600186,Pacific Textiles Ltd,Vehicle ID Tags,2026-05-15,2026-06-05,2026-06-05,1101,1101,51.48,51.48,EUR,No Exception
+PO-202600187,Alpine Precision Manufacturing,Connectors,2026-07-01,2026-07-20,2026-08-04,988,1067,55.58,48.91,EUR,Multiple
+PO-202600188,BlueHarbor Freight,Sensor Units,2026-05-07,2026-05-19,2026-05-19,1891,1891,9.17,9.17,EUR,No Exception
+PO-202600189,Nordic Parts Supply,Housing Components,2026-05-02,2026-05-20,2026-05-20,1328,1328,54.73,54.73,EUR,No Exception
+PO-202600190,BlueHarbor Freight,Cable Assemblies,2026-05-25,2026-06-13,2026-06-13,979,979,44.21,44.21,EUR,No Exception
+PO-202600191,Alpine Precision Manufacturing,Housing Components,2026-05-22,2026-06-14,2026-06-14,974,974,75.77,75.77,EUR,No Exception
+PO-202600192,Anatolia Trading Co,Control Boards,2026-05-10,2026-06-02,2026-06-02,1544,1544,10.34,10.34,EUR,No Exception
+PO-202600193,Ostsee Maritime Services,RFID Modules,2026-05-07,2026-05-21,2026-05-26,1456,1456,78.65,78.65,EUR,Delay
+PO-202600194,Ostsee Maritime Services,Control Boards,2026-07-07,2026-07-28,2026-07-28,1712,1712,13.23,11.64,EUR,Price Variance
+PO-202600195,Anatolia Trading Co,Control Boards,2026-05-24,2026-06-16,2026-06-16,1827,1827,78.06,93.67,EUR,Price Variance
+PO-202600196,Danube Packaging Solutions,Control Boards,2026-07-01,2026-07-14,2026-07-24,1233,924,44.36,47.02,EUR,Multiple
+PO-202600197,Ostsee Maritime Services,Vehicle ID Tags,2026-06-03,2026-06-16,2026-06-16,1611,1611,25.48,25.48,EUR,No Exception
+PO-202600198,Anatolia Trading Co,Control Boards,2026-04-19,2026-05-07,2026-05-07,109,109,17.38,17.38,EUR,No Exception
+PO-202600199,BlueHarbor Freight,Cable Assemblies,2026-07-13,2026-08-03,2026-08-08,62,52,17.47,15.37,EUR,Multiple
+PO-202600200,Baltic Steel Works,RFID Modules,2026-06-29,2026-07-21,2026-07-21,909,909,39.93,42.33,EUR,Price Variance
+PO-202600201,BlueHarbor Freight,Mounting Hardware,2026-07-11,2026-07-22,2026-07-22,368,368,15.49,15.49,EUR,No Exception
+PO-202600202,Ostsee Maritime Services,Mounting Hardware,2026-07-07,2026-07-31,2026-07-31,1405,1405,37.48,37.48,EUR,No Exception
+PO-202600203,BlueHarbor Freight,Mounting Hardware,2026-06-30,2026-07-16,2026-07-16,1596,1596,44.77,44.77,EUR,No Exception
+PO-202600204,Anatolia Trading Co,Cable Assemblies,2026-04-29,2026-05-24,2026-05-28,1129,846,57.54,54.09,EUR,Multiple
+PO-202600205,Nordwind Logistik GmbH,Connectors,2026-05-28,2026-06-11,2026-06-11,1615,1615,23.58,23.58,EUR,No Exception
+PO-202600206,Pacific Textiles Ltd,Control Boards,2026-05-04,2026-05-27,2026-05-27,409,409,13.16,13.16,EUR,No Exception
+PO-202600207,BlueHarbor Freight,Control Boards,2026-05-21,2026-06-02,2026-06-19,863,863,73.6,73.6,EUR,Delay
+PO-202600208,Anatolia Trading Co,RFID Modules,2026-04-20,2026-05-13,2026-05-13,1224,1224,35.86,35.86,EUR,No Exception
+PO-202600209,BlueHarbor Freight,Cable Assemblies,2026-05-19,2026-06-10,2026-06-24,92,69,82.21,92.08,EUR,Multiple
+PO-202600210,Pacific Textiles Ltd,Control Boards,2026-07-12,2026-08-04,2026-08-04,1256,1256,35.54,37.67,EUR,Price Variance
+PO-202600211,Nordic Parts Supply,Sensor Units,2026-05-08,2026-05-23,2026-05-23,206,189,44.61,44.61,EUR,Quantity Mismatch
+PO-202600212,Baltic Steel Works,Sensor Units,2026-06-24,2026-07-11,2026-07-11,260,260,14.58,14.58,EUR,No Exception
+PO-202600213,Alpine Precision Manufacturing,Connectors,2026-05-25,2026-06-06,2026-06-06,412,412,80.98,80.98,EUR,No Exception
+PO-202600214,Alpine Precision Manufacturing,RFID Modules,2026-05-23,2026-06-12,2026-06-12,1819,1819,82.61,82.61,EUR,No Exception
+PO-202600215,Baltic Steel Works,Vehicle ID Tags,2026-07-10,2026-08-04,2026-08-04,955,955,54.59,54.59,EUR,No Exception
+PO-202600216,Nordwind Logistik GmbH,Vehicle ID Tags,2026-07-13,2026-08-03,2026-08-03,1089,1089,8.62,8.62,EUR,No Exception
+PO-202600217,BlueHarbor Freight,Housing Components,2026-06-04,2026-06-25,2026-06-25,1753,1753,26.18,26.18,EUR,No Exception
+PO-202600218,Nordwind Logistik GmbH,Connectors,2026-06-18,2026-07-12,2026-07-12,1238,1238,48.23,48.23,EUR,No Exception
+PO-202600219,Nordwind Logistik GmbH,Connectors,2026-04-28,2026-05-14,2026-05-14,708,708,52.41,52.41,EUR,No Exception
+PO-202600220,BlueHarbor Freight,Sensor Units,2026-05-11,2026-05-24,2026-05-24,1710,1710,76.68,76.68,EUR,No Exception
+PO-202600221,Danube Packaging Solutions,Sensor Units,2026-07-11,2026-07-22,2026-07-22,557,557,60.88,60.88,EUR,No Exception
+PO-202600222,Nordic Parts Supply,Vehicle ID Tags,2026-06-06,2026-06-27,2026-06-27,813,813,78.23,78.23,EUR,No Exception
+PO-202600223,Ostsee Maritime Services,Mounting Hardware,2026-06-02,2026-06-22,2026-06-22,184,184,29.7,29.7,EUR,No Exception
+PO-202600224,Baltic Steel Works,Sensor Units,2026-06-21,2026-07-09,2026-07-09,1532,1532,72.75,72.75,EUR,No Exception
+PO-202600225,Ostsee Maritime Services,Sensor Units,2026-04-20,2026-05-10,2026-05-10,216,216,50.58,53.61,EUR,Price Variance
+PO-202600226,Nordic Parts Supply,Sensor Units,2026-06-06,2026-06-18,2026-06-18,684,684,48.61,48.61,EUR,No Exception
+PO-202600227,Nordwind Logistik GmbH,Control Boards,2026-05-30,2026-06-11,2026-06-11,1373,1373,57.81,57.81,EUR,No Exception
+PO-202600228,Alpine Precision Manufacturing,Cable Assemblies,2026-06-30,2026-07-19,2026-07-19,419,419,80.97,80.97,EUR,No Exception
+PO-202600229,BlueHarbor Freight,Vehicle ID Tags,2026-04-29,2026-05-16,2026-05-16,331,331,15.28,15.28,EUR,No Exception
+PO-202600230,Baltic Steel Works,Sensor Units,2026-07-10,2026-07-30,2026-08-06,1844,1567,65.72,61.78,EUR,Multiple
+PO-202600231,Pacific Textiles Ltd,Connectors,2026-04-22,2026-05-16,2026-05-16,139,139,36.4,36.4,EUR,No Exception
+PO-202600232,Danube Packaging Solutions,Cable Assemblies,2026-05-01,2026-05-20,2026-05-20,1590,1590,64.25,64.25,EUR,No Exception
+PO-202600233,Pacific Textiles Ltd,Control Boards,2026-06-07,2026-06-26,2026-06-26,1706,1706,67.21,67.21,EUR,No Exception
+PO-202600234,Danube Packaging Solutions,Housing Components,2026-06-14,2026-07-08,2026-07-08,995,995,65.98,65.98,EUR,No Exception
+PO-202600235,Anatolia Trading Co,Vehicle ID Tags,2026-05-06,2026-05-21,2026-05-21,1722,1722,18.98,18.98,EUR,No Exception
+PO-202600236,Danube Packaging Solutions,RFID Modules,2026-04-25,2026-05-20,2026-05-20,1840,1840,33.12,33.12,EUR,No Exception
+PO-202600237,Danube Packaging Solutions,Sensor Units,2026-07-04,2026-07-23,2026-07-23,221,221,65.46,65.46,EUR,No Exception
+PO-202600238,Alpine Precision Manufacturing,Control Boards,2026-05-07,2026-05-30,2026-05-30,237,237,80.58,80.58,EUR,No Exception
+PO-202600239,Pacific Textiles Ltd,Housing Components,2026-06-07,2026-06-17,2026-06-17,899,899,6.89,6.89,EUR,No Exception
+PO-202600240,BlueHarbor Freight,Control Boards,2026-06-09,2026-06-21,2026-06-21,817,817,21.02,21.02,EUR,No Exception
+PO-202600241,Alpine Precision Manufacturing,Sensor Units,2026-05-22,2026-06-05,2026-06-05,331,331,5.66,5.66,EUR,No Exception
+PO-202600242,Nordwind Logistik GmbH,Mounting Hardware,2026-06-06,2026-07-01,2026-07-01,968,968,53.27,53.27,EUR,No Exception
+PO-202600243,Baltic Steel Works,Housing Components,2026-06-01,2026-06-17,2026-06-17,1760,1760,14.84,14.84,EUR,No Exception
+PO-202600244,Nordwind Logistik GmbH,Cable Assemblies,2026-07-08,2026-07-21,2026-07-21,1639,1639,26.27,26.27,EUR,No Exception
+PO-202600245,BlueHarbor Freight,Connectors,2026-05-03,2026-05-26,2026-05-26,1358,1358,68.0,68.0,EUR,No Exception
+PO-202600246,Rheinland Components AG,Mounting Hardware,2026-06-18,2026-06-28,2026-06-28,1344,1344,45.02,45.02,EUR,No Exception
+PO-202600247,Ostsee Maritime Services,Sensor Units,2026-05-06,2026-05-29,2026-05-29,53,53,53.22,53.22,EUR,No Exception
+PO-202600248,Alpine Precision Manufacturing,Vehicle ID Tags,2026-05-20,2026-06-01,2026-06-16,1122,1122,82.91,82.91,EUR,Delay
+PO-202600249,Pacific Textiles Ltd,RFID Modules,2026-06-14,2026-07-06,2026-07-20,814,814,23.43,23.43,EUR,Delay
+PO-202600250,Rheinland Components AG,Connectors,2026-05-11,2026-05-31,2026-05-31,323,323,6.16,6.16,EUR,No Exception
+PO-202600251,Nordwind Logistik GmbH,Cable Assemblies,2026-05-13,2026-06-07,2026-06-11,1343,1235,17.54,16.49,EUR,Multiple
+PO-202600252,Danube Packaging Solutions,Connectors,2026-06-21,2026-07-02,2026-07-02,696,696,79.5,79.5,EUR,No Exception
+PO-202600253,Nordic Parts Supply,Vehicle ID Tags,2026-04-21,2026-05-09,2026-05-09,124,124,64.65,64.65,EUR,No Exception
+PO-202600254,Ostsee Maritime Services,Connectors,2026-05-26,2026-06-15,2026-06-15,609,609,12.77,12.77,EUR,No Exception
+PO-202600255,Alpine Precision Manufacturing,Control Boards,2026-07-13,2026-08-04,2026-08-04,744,744,82.83,82.83,EUR,No Exception
+PO-202600256,Ostsee Maritime Services,Sensor Units,2026-07-13,2026-07-31,2026-07-31,1690,1690,9.32,9.32,EUR,No Exception
+PO-202600257,Anatolia Trading Co,Mounting Hardware,2026-04-21,2026-05-10,2026-05-10,707,707,10.96,10.96,EUR,No Exception
+PO-202600258,Nordic Parts Supply,Housing Components,2026-05-04,2026-05-28,2026-06-11,1284,1386,61.71,54.3,EUR,Multiple
+PO-202600259,BlueHarbor Freight,Housing Components,2026-05-08,2026-05-26,2026-05-26,1359,1359,83.35,83.35,EUR,No Exception
+PO-202600260,Nordwind Logistik GmbH,Sensor Units,2026-07-07,2026-07-28,2026-07-28,1100,1100,68.59,68.59,EUR,No Exception
+PO-202600261,Nordic Parts Supply,Control Boards,2026-07-03,2026-07-27,2026-07-27,121,121,12.91,12.91,EUR,No Exception
+PO-202600262,Alpine Precision Manufacturing,Control Boards,2026-07-03,2026-07-25,2026-07-25,1994,1994,49.3,49.3,EUR,No Exception
+PO-202600263,Danube Packaging Solutions,Control Boards,2026-05-18,2026-06-08,2026-06-08,959,959,65.45,65.45,EUR,No Exception
+PO-202600264,BlueHarbor Freight,Vehicle ID Tags,2026-04-29,2026-05-21,2026-05-21,693,693,56.09,56.09,EUR,No Exception
+PO-202600265,BlueHarbor Freight,Mounting Hardware,2026-06-29,2026-07-14,2026-07-14,1072,1072,45.21,45.21,EUR,No Exception
+PO-202600266,Anatolia Trading Co,Connectors,2026-06-17,2026-07-05,2026-07-05,1491,1491,39.32,39.32,EUR,No Exception
+PO-202600267,BlueHarbor Freight,Control Boards,2026-06-09,2026-06-25,2026-06-25,301,325,13.7,13.7,EUR,Quantity Mismatch
+PO-202600268,Anatolia Trading Co,Sensor Units,2026-07-12,2026-08-02,2026-08-02,1503,1503,7.86,7.86,EUR,No Exception
+PO-202600269,Pacific Textiles Ltd,Sensor Units,2026-06-12,2026-06-27,2026-06-27,1675,1675,32.32,32.32,EUR,No Exception
+PO-202600270,Baltic Steel Works,Control Boards,2026-04-15,2026-05-02,2026-05-02,1668,1668,43.26,43.26,EUR,No Exception
+PO-202600271,Anatolia Trading Co,Housing Components,2026-06-27,2026-07-21,2026-07-26,1695,1695,83.6,83.6,EUR,Delay
+PO-202600272,Baltic Steel Works,RFID Modules,2026-05-11,2026-06-05,2026-06-05,1126,1126,36.39,36.39,EUR,No Exception
+PO-202600273,Danube Packaging Solutions,Control Boards,2026-06-13,2026-06-27,2026-06-27,699,699,55.49,55.49,EUR,No Exception
+PO-202600274,Baltic Steel Works,Sensor Units,2026-07-08,2026-07-22,2026-07-22,1848,1848,70.9,70.9,EUR,No Exception
+PO-202600275,BlueHarbor Freight,Sensor Units,2026-04-27,2026-05-11,2026-05-11,936,936,43.99,43.99,EUR,No Exception
+PO-202600276,Pacific Textiles Ltd,Control Boards,2026-04-25,2026-05-14,2026-05-14,387,387,15.86,15.86,EUR,No Exception
+PO-202600277,Danube Packaging Solutions,Mounting Hardware,2026-04-24,2026-05-13,2026-05-13,1782,1782,9.01,9.01,EUR,No Exception
+PO-202600278,Danube Packaging Solutions,Sensor Units,2026-06-03,2026-06-17,2026-06-17,1330,1330,27.48,27.48,EUR,No Exception
+PO-202600279,Baltic Steel Works,Control Boards,2026-05-09,2026-05-23,2026-05-23,400,400,56.85,56.85,EUR,No Exception
+PO-202600280,Baltic Steel Works,Housing Components,2026-06-08,2026-06-19,2026-06-19,1740,1740,73.76,69.33,EUR,Price Variance
+PO-202600281,Anatolia Trading Co,Connectors,2026-06-18,2026-06-28,2026-06-28,1069,1069,75.84,75.84,EUR,No Exception
+PO-202600282,Alpine Precision Manufacturing,RFID Modules,2026-05-03,2026-05-20,2026-05-20,1698,1698,69.11,69.11,EUR,No Exception
+PO-202600283,Pacific Textiles Ltd,Control Boards,2026-06-11,2026-06-22,2026-06-22,373,373,38.77,38.77,EUR,No Exception
+PO-202600284,Nordic Parts Supply,Housing Components,2026-05-08,2026-05-22,2026-05-22,690,690,73.57,73.57,EUR,No Exception
+PO-202600285,Nordic Parts Supply,Cable Assemblies,2026-05-28,2026-06-11,2026-06-11,1607,1607,33.07,33.07,EUR,No Exception
+PO-202600286,BlueHarbor Freight,Vehicle ID Tags,2026-07-05,2026-07-29,2026-07-29,300,300,24.57,24.57,EUR,No Exception
+PO-202600287,Pacific Textiles Ltd,Sensor Units,2026-06-30,2026-07-19,2026-07-19,1986,1986,34.19,34.19,EUR,No Exception
+PO-202600288,Rheinland Components AG,Connectors,2026-04-23,2026-05-13,2026-05-13,1962,1962,50.16,50.16,EUR,No Exception
+PO-202600289,BlueHarbor Freight,Housing Components,2026-05-23,2026-06-16,2026-06-16,1071,1071,75.02,75.02,EUR,No Exception
+PO-202600290,Nordwind Logistik GmbH,Mounting Hardware,2026-05-09,2026-06-02,2026-06-02,543,543,20.25,20.25,EUR,No Exception
+PO-202600291,Alpine Precision Manufacturing,Mounting Hardware,2026-04-15,2026-05-10,2026-05-10,1273,1273,75.29,75.29,EUR,No Exception
+PO-202600292,Ostsee Maritime Services,Control Boards,2026-06-23,2026-07-03,2026-07-03,1785,1785,11.37,12.05,EUR,Price Variance
+PO-202600293,Nordic Parts Supply,Mounting Hardware,2026-06-11,2026-06-22,2026-06-22,870,870,6.72,6.72,EUR,No Exception
+PO-202600294,Anatolia Trading Co,RFID Modules,2026-05-08,2026-05-20,2026-05-20,841,841,44.1,44.1,EUR,No Exception
+PO-202600295,Nordic Parts Supply,Control Boards,2026-06-20,2026-07-04,2026-07-04,248,248,35.0,35.0,EUR,No Exception
+PO-202600296,Nordwind Logistik GmbH,Vehicle ID Tags,2026-06-03,2026-06-17,2026-06-17,457,457,52.2,52.2,EUR,No Exception
+PO-202600297,Danube Packaging Solutions,Connectors,2026-05-23,2026-06-03,2026-06-03,330,330,61.37,61.37,EUR,No Exception
+PO-202600298,Ostsee Maritime Services,Mounting Hardware,2026-04-15,2026-04-29,2026-04-29,1291,1291,76.18,71.61,EUR,Price Variance
+PO-202600299,Baltic Steel Works,Mounting Hardware,2026-04-21,2026-05-11,2026-05-11,1088,1088,70.83,70.83,EUR,No Exception
+PO-202600300,BlueHarbor Freight,Housing Components,2026-07-03,2026-07-28,2026-07-28,1720,1720,3.87,3.87,EUR,No Exception
+PO-202600301,Nordwind Logistik GmbH,Connectors,2026-07-05,2026-07-24,2026-07-24,1681,1681,76.65,76.65,EUR,No Exception
+PO-202600302,Baltic Steel Works,Cable Assemblies,2026-06-03,2026-06-21,2026-06-21,1392,1392,67.09,67.09,EUR,No Exception
+PO-202600303,Baltic Steel Works,Housing Components,2026-06-29,2026-07-10,2026-07-10,1245,1245,42.14,42.14,EUR,No Exception
+PO-202600304,Nordwind Logistik GmbH,Connectors,2026-06-06,2026-06-20,2026-06-29,1732,1732,58.66,58.66,EUR,Delay
+PO-202600305,Ostsee Maritime Services,Connectors,2026-04-28,2026-05-18,2026-05-18,907,907,14.99,14.99,EUR,No Exception
+PO-202600306,Nordic Parts Supply,Connectors,2026-04-26,2026-05-07,2026-05-07,1495,1495,13.89,13.89,EUR,No Exception
+PO-202600307,Danube Packaging Solutions,Control Boards,2026-05-12,2026-06-03,2026-06-03,692,692,81.43,81.43,EUR,No Exception
+PO-202600308,Anatolia Trading Co,Connectors,2026-07-04,2026-07-25,2026-07-25,1434,1434,66.19,66.19,EUR,No Exception
+PO-202600309,Anatolia Trading Co,Mounting Hardware,2026-06-25,2026-07-11,2026-07-11,554,554,25.52,25.52,EUR,No Exception
+PO-202600310,Nordic Parts Supply,Mounting Hardware,2026-07-01,2026-07-17,2026-07-17,1463,1463,60.66,60.66,EUR,No Exception
+PO-202600311,Ostsee Maritime Services,Control Boards,2026-07-04,2026-07-23,2026-07-23,299,299,49.81,49.81,EUR,No Exception
+PO-202600312,BlueHarbor Freight,Control Boards,2026-05-03,2026-05-17,2026-05-17,644,644,5.97,5.97,EUR,No Exception
+PO-202600313,Pacific Textiles Ltd,Mounting Hardware,2026-05-07,2026-05-31,2026-05-31,1393,1393,23.66,23.66,EUR,No Exception
+PO-202600314,Pacific Textiles Ltd,Cable Assemblies,2026-04-24,2026-05-12,2026-05-12,331,331,11.51,11.51,EUR,No Exception
+PO-202600315,Pacific Textiles Ltd,Vehicle ID Tags,2026-06-24,2026-07-05,2026-07-05,1421,1421,77.18,77.18,EUR,No Exception
+PO-202600316,Rheinland Components AG,Vehicle ID Tags,2026-07-03,2026-07-16,2026-07-16,896,896,29.75,29.75,EUR,No Exception
+PO-202600317,Alpine Precision Manufacturing,Connectors,2026-05-21,2026-06-05,2026-06-05,883,883,56.36,56.36,EUR,No Exception
+PO-202600318,Nordwind Logistik GmbH,RFID Modules,2026-06-09,2026-06-25,2026-06-25,1598,1598,82.02,82.02,EUR,No Exception
+PO-202600319,Nordwind Logistik GmbH,Sensor Units,2026-04-28,2026-05-15,2026-05-15,1145,1145,63.44,63.44,EUR,No Exception
+PO-202600320,Nordwind Logistik GmbH,Housing Components,2026-07-07,2026-07-30,2026-07-30,1856,1856,71.6,71.6,EUR,No Exception
+PO-202600321,Anatolia Trading Co,Vehicle ID Tags,2026-07-01,2026-07-26,2026-07-26,431,431,79.77,79.77,EUR,No Exception
+PO-202600322,Alpine Precision Manufacturing,Connectors,2026-07-11,2026-07-21,2026-07-21,661,661,49.36,52.32,EUR,Price Variance
+PO-202600323,BlueHarbor Freight,Control Boards,2026-06-26,2026-07-10,2026-07-10,1792,1792,44.1,44.1,EUR,No Exception
+PO-202600324,Rheinland Components AG,Vehicle ID Tags,2026-07-03,2026-07-18,2026-07-18,1547,1547,40.36,40.36,EUR,No Exception
+PO-202600325,Pacific Textiles Ltd,Sensor Units,2026-04-17,2026-05-07,2026-05-07,1669,1669,26.84,26.84,EUR,No Exception
+PO-202600326,Ostsee Maritime Services,RFID Modules,2026-06-20,2026-07-12,2026-07-12,1743,1743,37.79,37.79,EUR,No Exception
+PO-202600327,Nordwind Logistik GmbH,Mounting Hardware,2026-05-14,2026-05-29,2026-05-29,337,337,41.89,41.89,EUR,No Exception
+PO-202600328,Nordic Parts Supply,Mounting Hardware,2026-07-07,2026-07-29,2026-07-29,532,532,39.36,39.36,EUR,No Exception
+PO-202600329,Nordwind Logistik GmbH,RFID Modules,2026-06-26,2026-07-06,2026-07-06,585,585,56.43,56.43,EUR,No Exception
+PO-202600330,Anatolia Trading Co,RFID Modules,2026-07-01,2026-07-25,2026-07-25,678,678,15.68,15.68,EUR,No Exception
+PO-202600331,Rheinland Components AG,Connectors,2026-06-26,2026-07-15,2026-07-15,802,802,53.21,53.21,EUR,No Exception
+PO-202600332,Ostsee Maritime Services,Connectors,2026-05-09,2026-05-23,2026-05-23,981,981,64.19,64.19,EUR,No Exception
+PO-202600333,BlueHarbor Freight,Connectors,2026-06-24,2026-07-10,2026-07-10,1610,1610,22.92,22.92,EUR,No Exception
+PO-202600334,Danube Packaging Solutions,Sensor Units,2026-04-24,2026-05-15,2026-05-15,209,240,78.17,78.17,EUR,Quantity Mismatch
+PO-202600335,Pacific Textiles Ltd,Connectors,2026-07-02,2026-07-17,2026-07-17,721,721,73.0,73.0,EUR,No Exception
+PO-202600336,Alpine Precision Manufacturing,Sensor Units,2026-07-01,2026-07-13,2026-07-13,1890,1890,44.61,44.61,EUR,No Exception
+PO-202600337,Anatolia Trading Co,Vehicle ID Tags,2026-05-05,2026-05-28,2026-05-28,985,985,49.02,49.02,EUR,No Exception
+PO-202600338,Baltic Steel Works,RFID Modules,2026-06-27,2026-07-19,2026-07-19,571,571,69.86,69.86,EUR,No Exception
+PO-202600339,Alpine Precision Manufacturing,Vehicle ID Tags,2026-05-26,2026-06-06,2026-06-11,917,917,30.92,30.92,EUR,Delay
+PO-202600340,Ostsee Maritime Services,Housing Components,2026-05-12,2026-05-31,2026-06-14,887,957,17.35,19.43,EUR,Multiple
+PO-202600341,Rheinland Components AG,Control Boards,2026-06-25,2026-07-07,2026-07-07,1448,1448,82.04,82.04,EUR,No Exception
+PO-202600342,Rheinland Components AG,Cable Assemblies,2026-05-05,2026-05-18,2026-05-18,415,415,84.41,84.41,EUR,No Exception
+PO-202600343,Danube Packaging Solutions,Housing Components,2026-04-17,2026-04-27,2026-04-27,1598,1598,4.38,4.38,EUR,No Exception
+PO-202600344,Rheinland Components AG,Mounting Hardware,2026-05-02,2026-05-24,2026-05-24,1736,1736,21.45,21.45,EUR,No Exception
+PO-202600345,Nordwind Logistik GmbH,Housing Components,2026-05-14,2026-05-30,2026-05-30,1969,1969,74.7,74.7,EUR,No Exception
+PO-202600346,Baltic Steel Works,Vehicle ID Tags,2026-07-01,2026-07-11,2026-07-28,542,542,19.5,19.5,EUR,Delay
+PO-202600347,Danube Packaging Solutions,Cable Assemblies,2026-07-11,2026-07-28,2026-07-28,1566,1566,6.15,6.15,EUR,No Exception
+PO-202600348,Baltic Steel Works,Control Boards,2026-05-10,2026-05-21,2026-05-21,336,336,44.07,44.07,EUR,No Exception
+PO-202600349,Anatolia Trading Co,Mounting Hardware,2026-06-11,2026-07-01,2026-07-01,535,577,27.4,27.4,EUR,Quantity Mismatch
+PO-202600350,Rheinland Components AG,Housing Components,2026-05-20,2026-05-31,2026-05-31,1190,1190,80.75,80.75,EUR,No Exception
+PO-202600351,Ostsee Maritime Services,Control Boards,2026-07-12,2026-08-06,2026-08-06,146,146,82.71,82.71,EUR,No Exception
+PO-202600352,Danube Packaging Solutions,Connectors,2026-06-02,2026-06-25,2026-06-25,886,886,14.81,14.81,EUR,No Exception
+PO-202600353,Rheinland Components AG,Connectors,2026-07-08,2026-07-25,2026-07-25,1789,1789,21.09,21.09,EUR,No Exception
+PO-202600354,Danube Packaging Solutions,Sensor Units,2026-04-25,2026-05-06,2026-05-06,1201,1201,36.55,36.55,EUR,No Exception
+PO-202600355,BlueHarbor Freight,Connectors,2026-07-11,2026-08-02,2026-08-02,547,547,23.54,23.54,EUR,No Exception
+PO-202600356,Nordwind Logistik GmbH,Mounting Hardware,2026-05-01,2026-05-22,2026-05-22,239,239,46.69,46.69,EUR,No Exception
+PO-202600357,Baltic Steel Works,Cable Assemblies,2026-07-10,2026-08-01,2026-08-10,1429,1429,52.41,52.41,EUR,Delay
+PO-202600358,Nordwind Logistik GmbH,Cable Assemblies,2026-05-08,2026-06-02,2026-06-02,477,477,74.23,74.23,EUR,No Exception
+PO-202600359,Alpine Precision Manufacturing,Cable Assemblies,2026-04-24,2026-05-10,2026-05-10,1568,1568,12.18,12.18,EUR,No Exception
+PO-202600360,Anatolia Trading Co,Housing Components,2026-05-24,2026-06-09,2026-06-09,862,862,78.0,78.0,EUR,No Exception
+PO-202600361,Nordic Parts Supply,Connectors,2026-06-19,2026-07-13,2026-07-13,1142,1142,56.02,56.02,EUR,No Exception
+PO-202600362,Nordic Parts Supply,Cable Assemblies,2026-05-13,2026-06-06,2026-06-06,251,251,68.73,68.73,EUR,No Exception
+PO-202600363,Pacific Textiles Ltd,Sensor Units,2026-06-08,2026-06-29,2026-06-29,690,690,36.65,36.65,EUR,No Exception
+PO-202600364,Ostsee Maritime Services,Mounting Hardware,2026-05-31,2026-06-10,2026-06-10,584,584,48.15,48.15,EUR,No Exception
+PO-202600365,Pacific Textiles Ltd,Connectors,2026-05-19,2026-06-02,2026-06-02,451,451,29.71,29.71,EUR,No Exception
+PO-202600366,Alpine Precision Manufacturing,Connectors,2026-06-05,2026-06-25,2026-06-25,577,577,65.48,65.48,EUR,No Exception
+PO-202600367,Danube Packaging Solutions,Vehicle ID Tags,2026-05-07,2026-05-22,2026-05-30,1550,1782,68.09,59.92,EUR,Multiple
+PO-202600368,Rheinland Components AG,Cable Assemblies,2026-06-17,2026-06-29,2026-07-15,1985,1985,69.98,69.98,EUR,Delay
+PO-202600369,Alpine Precision Manufacturing,Control Boards,2026-04-15,2026-04-27,2026-04-27,1498,1498,14.96,14.96,EUR,No Exception
+PO-202600370,Alpine Precision Manufacturing,Connectors,2026-07-07,2026-07-18,2026-07-18,1315,1315,55.11,55.11,EUR,No Exception
+PO-202600371,Nordwind Logistik GmbH,Mounting Hardware,2026-06-02,2026-06-12,2026-06-12,63,63,46.41,46.41,EUR,No Exception
+PO-202600372,Ostsee Maritime Services,Sensor Units,2026-06-18,2026-07-07,2026-07-07,85,85,43.93,43.93,EUR,No Exception
+PO-202600373,Danube Packaging Solutions,Mounting Hardware,2026-06-20,2026-07-03,2026-07-03,1930,2219,10.45,10.45,EUR,Quantity Mismatch
+PO-202600374,Pacific Textiles Ltd,Mounting Hardware,2026-06-14,2026-07-05,2026-07-22,597,686,68.08,64.0,EUR,Multiple
+PO-202600375,Nordwind Logistik GmbH,RFID Modules,2026-05-17,2026-05-29,2026-05-29,1388,1388,84.31,84.31,EUR,No Exception
+PO-202600376,Nordwind Logistik GmbH,Sensor Units,2026-04-21,2026-05-13,2026-05-13,826,826,33.62,33.62,EUR,No Exception
+PO-202600377,Nordic Parts Supply,RFID Modules,2026-06-13,2026-06-25,2026-06-25,1073,1073,72.24,72.24,EUR,No Exception
+PO-202600378,Baltic Steel Works,Connectors,2026-05-14,2026-05-25,2026-05-25,520,520,19.94,19.94,EUR,No Exception
+PO-202600379,Anatolia Trading Co,Vehicle ID Tags,2026-05-13,2026-05-31,2026-05-31,145,145,78.74,78.74,EUR,No Exception
+PO-202600380,Rheinland Components AG,Housing Components,2026-06-30,2026-07-15,2026-07-15,1952,2244,72.66,72.66,EUR,Quantity Mismatch
+PO-202600381,Ostsee Maritime Services,Control Boards,2026-06-18,2026-06-30,2026-06-30,662,662,15.9,15.9,EUR,No Exception
+PO-202600382,BlueHarbor Freight,Control Boards,2026-05-12,2026-06-03,2026-06-03,1597,1597,63.53,63.53,EUR,No Exception
+PO-202600383,Nordic Parts Supply,Housing Components,2026-05-12,2026-05-23,2026-05-23,250,250,38.56,38.56,EUR,No Exception
+PO-202600384,Alpine Precision Manufacturing,Connectors,2026-05-21,2026-06-10,2026-06-10,110,110,54.82,54.82,EUR,No Exception
+PO-202600385,Rheinland Components AG,Housing Components,2026-05-21,2026-06-07,2026-06-07,778,778,48.13,48.13,EUR,No Exception
+PO-202600386,BlueHarbor Freight,RFID Modules,2026-05-11,2026-05-23,2026-05-23,1631,1631,53.54,53.54,EUR,No Exception
+PO-202600387,Rheinland Components AG,Housing Components,2026-04-26,2026-05-14,2026-05-14,365,365,33.85,33.85,EUR,No Exception
+PO-202600388,Nordic Parts Supply,Mounting Hardware,2026-05-22,2026-06-11,2026-06-11,788,788,11.29,12.64,EUR,Price Variance
+PO-202600389,Danube Packaging Solutions,Housing Components,2026-07-08,2026-07-21,2026-07-21,321,321,9.7,9.7,EUR,No Exception
+PO-202600390,Baltic Steel Works,Control Boards,2026-06-14,2026-06-27,2026-06-27,103,103,9.89,9.89,EUR,No Exception
+PO-202600391,BlueHarbor Freight,Cable Assemblies,2026-07-05,2026-07-27,2026-07-27,75,75,26.58,26.58,EUR,No Exception
+PO-202600392,Alpine Precision Manufacturing,Sensor Units,2026-06-09,2026-06-24,2026-06-24,1453,1453,33.91,35.94,EUR,Price Variance
+PO-202600393,Alpine Precision Manufacturing,RFID Modules,2026-05-12,2026-05-24,2026-05-24,392,392,38.36,38.36,EUR,No Exception
+PO-202600394,Alpine Precision Manufacturing,Cable Assemblies,2026-06-03,2026-06-24,2026-06-24,565,565,80.4,80.4,EUR,No Exception
+PO-202600395,Nordic Parts Supply,Connectors,2026-04-15,2026-05-09,2026-05-22,269,309,13.68,15.32,EUR,Multiple
+PO-202600396,Baltic Steel Works,Sensor Units,2026-05-10,2026-05-30,2026-05-30,931,931,69.78,69.78,EUR,No Exception
+PO-202600397,Alpine Precision Manufacturing,Control Boards,2026-05-23,2026-06-11,2026-06-11,706,706,52.26,52.26,EUR,No Exception
+PO-202600398,Alpine Precision Manufacturing,Cable Assemblies,2026-06-06,2026-06-21,2026-06-21,865,865,82.42,82.42,EUR,No Exception
+PO-202600399,Nordic Parts Supply,RFID Modules,2026-06-12,2026-07-02,2026-07-02,820,820,25.62,25.62,EUR,No Exception
+PO-202600400,Pacific Textiles Ltd,Connectors,2026-05-26,2026-06-11,2026-06-28,1262,1262,84.77,84.77,EUR,Delay
+PO-202600401,Ostsee Maritime Services,Connectors,2026-05-24,2026-06-12,2026-06-12,1752,1752,59.66,59.66,EUR,No Exception
+PO-202600402,Rheinland Components AG,Housing Components,2026-05-04,2026-05-18,2026-05-18,1347,1347,27.48,27.48,EUR,No Exception
+PO-202600403,Baltic Steel Works,Housing Components,2026-05-27,2026-06-18,2026-06-18,201,201,39.55,39.55,EUR,No Exception
+PO-202600404,Danube Packaging Solutions,RFID Modules,2026-07-05,2026-07-28,2026-07-28,1163,1163,5.53,5.53,EUR,No Exception
+PO-202600405,Rheinland Components AG,Vehicle ID Tags,2026-06-25,2026-07-08,2026-07-08,1624,1624,22.98,22.98,EUR,No Exception
+PO-202600406,BlueHarbor Freight,Vehicle ID Tags,2026-04-30,2026-05-22,2026-05-22,1591,1591,29.86,29.86,EUR,No Exception
+PO-202600407,Danube Packaging Solutions,Cable Assemblies,2026-04-22,2026-05-05,2026-05-05,579,579,20.82,20.82,EUR,No Exception
+PO-202600408,Baltic Steel Works,Sensor Units,2026-05-31,2026-06-24,2026-06-24,816,816,34.77,34.77,EUR,No Exception
+PO-202600409,BlueHarbor Freight,RFID Modules,2026-06-10,2026-07-01,2026-07-01,100,100,42.33,42.33,EUR,No Exception
+PO-202600410,Pacific Textiles Ltd,Connectors,2026-05-15,2026-05-29,2026-05-29,763,763,28.23,28.23,EUR,No Exception
+PO-202600411,Alpine Precision Manufacturing,Control Boards,2026-06-27,2026-07-18,2026-07-18,1025,1025,10.55,10.55,EUR,No Exception
+PO-202600412,Nordwind Logistik GmbH,Control Boards,2026-06-21,2026-07-03,2026-07-03,664,664,6.19,6.19,EUR,No Exception
+PO-202600413,Pacific Textiles Ltd,Sensor Units,2026-06-14,2026-06-27,2026-06-27,1436,1436,68.5,68.5,EUR,No Exception
+PO-202600414,Pacific Textiles Ltd,Housing Components,2026-05-05,2026-05-20,2026-05-20,727,727,48.69,48.69,EUR,No Exception
+PO-202600415,Nordwind Logistik GmbH,Cable Assemblies,2026-05-02,2026-05-17,2026-05-17,431,431,55.34,55.34,EUR,No Exception
+PO-202600416,Anatolia Trading Co,RFID Modules,2026-04-17,2026-05-11,2026-05-11,1262,1072,37.94,37.94,EUR,Quantity Mismatch
+PO-202600417,Nordic Parts Supply,Cable Assemblies,2026-05-07,2026-05-20,2026-05-20,1687,1687,74.44,74.44,EUR,No Exception
+PO-202600418,Danube Packaging Solutions,Control Boards,2026-05-27,2026-06-20,2026-06-20,283,283,24.14,24.14,EUR,No Exception
+PO-202600419,Baltic Steel Works,Sensor Units,2026-06-30,2026-07-22,2026-07-22,1301,1301,34.88,39.07,EUR,Price Variance
+PO-202600420,BlueHarbor Freight,Cable Assemblies,2026-04-21,2026-05-10,2026-05-10,1931,1776,53.19,53.19,EUR,Quantity Mismatch
+PO-202600421,Danube Packaging Solutions,Housing Components,2026-05-22,2026-06-10,2026-06-10,289,289,17.6,17.6,EUR,No Exception
+PO-202600422,Rheinland Components AG,Connectors,2026-06-10,2026-07-03,2026-07-03,1271,1271,13.87,13.87,EUR,No Exception
+PO-202600423,Rheinland Components AG,Control Boards,2026-05-02,2026-05-17,2026-05-17,1186,1186,16.27,16.27,EUR,No Exception
+PO-202600424,Nordwind Logistik GmbH,Connectors,2026-06-16,2026-07-10,2026-07-10,1318,1318,6.92,6.92,EUR,No Exception
+PO-202600425,Danube Packaging Solutions,Connectors,2026-05-29,2026-06-12,2026-06-12,449,449,69.76,69.76,EUR,No Exception
+PO-202600426,Alpine Precision Manufacturing,Connectors,2026-05-06,2026-05-29,2026-05-29,1452,1452,43.07,43.07,EUR,No Exception
+PO-202600427,Pacific Textiles Ltd,Mounting Hardware,2026-06-13,2026-06-28,2026-06-28,219,219,49.15,49.15,EUR,No Exception
+PO-202600428,Alpine Precision Manufacturing,Connectors,2026-04-15,2026-04-26,2026-04-26,612,612,21.05,21.05,EUR,No Exception
+PO-202600429,Nordic Parts Supply,Vehicle ID Tags,2026-06-21,2026-07-04,2026-07-04,1222,1222,11.92,11.92,EUR,No Exception
+PO-202600430,Pacific Textiles Ltd,Mounting Hardware,2026-06-23,2026-07-17,2026-07-17,1168,1168,20.53,20.53,EUR,No Exception
+PO-202600431,BlueHarbor Freight,Connectors,2026-04-24,2026-05-05,2026-05-05,971,971,24.18,24.18,EUR,No Exception
+PO-202600432,Baltic Steel Works,Control Boards,2026-05-23,2026-06-05,2026-06-05,1638,1638,69.48,69.48,EUR,No Exception
+PO-202600433,Pacific Textiles Ltd,Vehicle ID Tags,2026-04-30,2026-05-23,2026-05-23,389,389,53.33,53.33,EUR,No Exception
+PO-202600434,Nordic Parts Supply,Mounting Hardware,2026-07-10,2026-07-31,2026-07-31,1140,1140,25.69,25.69,EUR,No Exception
+PO-202600435,BlueHarbor Freight,Sensor Units,2026-05-31,2026-06-19,2026-06-19,1222,1222,24.56,24.56,EUR,No Exception
+PO-202600436,Rheinland Components AG,Sensor Units,2026-04-19,2026-05-12,2026-05-12,1931,1931,7.39,7.39,EUR,No Exception
+PO-202600437,Ostsee Maritime Services,Connectors,2026-05-07,2026-05-24,2026-05-24,349,349,61.19,61.19,EUR,No Exception
+PO-202600438,Ostsee Maritime Services,Connectors,2026-06-30,2026-07-14,2026-07-14,1232,1232,54.67,54.67,EUR,No Exception
+PO-202600439,Ostsee Maritime Services,Mounting Hardware,2026-05-26,2026-06-07,2026-06-07,1347,1347,68.05,68.05,EUR,No Exception
+PO-202600440,Nordwind Logistik GmbH,RFID Modules,2026-06-26,2026-07-17,2026-07-17,981,981,80.9,80.9,EUR,No Exception
+PO-202600441,BlueHarbor Freight,Housing Components,2026-06-14,2026-07-08,2026-07-08,1350,1350,57.29,57.29,EUR,No Exception
+PO-202600442,Nordic Parts Supply,Mounting Hardware,2026-07-12,2026-07-28,2026-07-28,929,929,70.55,70.55,EUR,No Exception
+PO-202600443,Alpine Precision Manufacturing,Control Boards,2026-06-07,2026-06-27,2026-06-27,1170,1170,50.18,50.18,EUR,No Exception
+PO-202600444,Alpine Precision Manufacturing,Vehicle ID Tags,2026-07-09,2026-07-20,2026-07-20,144,144,10.71,10.71,EUR,No Exception
+PO-202600445,Nordwind Logistik GmbH,Housing Components,2026-07-04,2026-07-17,2026-07-17,1953,1953,73.26,73.26,EUR,No Exception
+PO-202600446,Anatolia Trading Co,Sensor Units,2026-06-09,2026-06-25,2026-06-25,1460,1460,77.53,77.53,EUR,No Exception
+PO-202600447,Nordic Parts Supply,Sensor Units,2026-06-18,2026-07-06,2026-07-06,241,241,56.5,56.5,EUR,No Exception
+PO-202600448,Pacific Textiles Ltd,Housing Components,2026-05-30,2026-06-10,2026-06-10,861,861,54.11,54.11,EUR,No Exception
+PO-202600449,BlueHarbor Freight,Sensor Units,2026-06-28,2026-07-10,2026-07-10,1491,1491,10.35,10.35,EUR,No Exception
+PO-202600450,Ostsee Maritime Services,Sensor Units,2026-06-03,2026-06-20,2026-06-20,1113,1113,58.6,51.57,EUR,Price Variance
+PO-202600451,Nordic Parts Supply,Control Boards,2026-07-04,2026-07-29,2026-08-04,195,195,21.39,21.39,EUR,Delay
+PO-202600452,Rheinland Components AG,Sensor Units,2026-06-20,2026-07-09,2026-07-09,330,330,34.07,34.07,EUR,No Exception
+PO-202600453,Rheinland Components AG,Connectors,2026-05-27,2026-06-08,2026-06-08,1136,1136,48.97,48.97,EUR,No Exception
+PO-202600454,Ostsee Maritime Services,Connectors,2026-05-08,2026-05-29,2026-05-29,1529,1529,20.08,20.08,EUR,No Exception
+PO-202600455,Ostsee Maritime Services,Control Boards,2026-05-07,2026-05-23,2026-06-13,227,227,76.47,76.47,EUR,Delay
+PO-202600456,BlueHarbor Freight,Cable Assemblies,2026-06-11,2026-07-04,2026-07-04,694,694,67.76,67.76,EUR,No Exception
+PO-202600457,Danube Packaging Solutions,Cable Assemblies,2026-06-22,2026-07-11,2026-07-11,1645,1645,80.16,75.35,EUR,Price Variance
+PO-202600458,Pacific Textiles Ltd,Connectors,2026-05-31,2026-06-22,2026-06-22,655,655,55.81,55.81,EUR,No Exception
+PO-202600459,BlueHarbor Freight,Vehicle ID Tags,2026-06-10,2026-07-02,2026-07-02,280,280,22.39,22.39,EUR,No Exception
+PO-202600460,Baltic Steel Works,Housing Components,2026-05-09,2026-05-30,2026-05-30,1962,1962,28.61,28.61,EUR,No Exception
+PO-202600461,BlueHarbor Freight,Vehicle ID Tags,2026-04-21,2026-05-12,2026-05-12,1168,1168,58.84,58.84,EUR,No Exception
+PO-202600462,Danube Packaging Solutions,Mounting Hardware,2026-05-10,2026-05-22,2026-06-06,78,78,24.13,24.13,EUR,Delay
+PO-202600463,BlueHarbor Freight,Mounting Hardware,2026-05-09,2026-06-01,2026-06-01,917,843,60.4,60.4,EUR,Quantity Mismatch
+PO-202600464,Rheinland Components AG,Control Boards,2026-05-13,2026-05-25,2026-05-25,1097,1097,78.48,78.48,EUR,No Exception
+PO-202600465,BlueHarbor Freight,Mounting Hardware,2026-06-02,2026-06-24,2026-06-24,1251,1251,54.83,54.83,EUR,No Exception
+PO-202600466,Pacific Textiles Ltd,RFID Modules,2026-04-27,2026-05-20,2026-05-20,1544,1544,81.16,81.16,EUR,No Exception
+PO-202600467,Anatolia Trading Co,Sensor Units,2026-05-05,2026-05-28,2026-05-28,287,287,39.9,39.9,EUR,No Exception
+PO-202600468,Rheinland Components AG,Connectors,2026-06-16,2026-06-29,2026-06-29,75,75,60.9,60.9,EUR,No Exception
+PO-202600469,Anatolia Trading Co,Sensor Units,2026-06-17,2026-07-08,2026-07-08,1121,1121,45.17,45.17,EUR,No Exception
+PO-202600470,BlueHarbor Freight,Vehicle ID Tags,2026-04-20,2026-05-11,2026-05-11,309,309,64.36,64.36,EUR,No Exception
+PO-202600471,Anatolia Trading Co,RFID Modules,2026-05-21,2026-06-10,2026-06-10,1702,1702,37.92,37.92,EUR,No Exception
+PO-202600472,Rheinland Components AG,Mounting Hardware,2026-06-02,2026-06-27,2026-06-27,982,903,44.64,44.64,EUR,Quantity Mismatch
+PO-202600473,Pacific Textiles Ltd,Vehicle ID Tags,2026-05-22,2026-06-04,2026-06-04,1881,1881,49.85,49.85,EUR,No Exception
+PO-202600474,Alpine Precision Manufacturing,Control Boards,2026-05-03,2026-05-14,2026-05-14,1808,1808,73.69,73.69,EUR,No Exception
+PO-202600475,Nordwind Logistik GmbH,Housing Components,2026-05-22,2026-06-13,2026-06-13,1934,1934,14.88,14.88,EUR,No Exception
+PO-202600476,Nordic Parts Supply,Mounting Hardware,2026-07-05,2026-07-22,2026-07-22,709,709,22.98,22.98,EUR,No Exception
+PO-202600477,Nordwind Logistik GmbH,Sensor Units,2026-06-06,2026-06-18,2026-06-18,1220,1220,33.26,33.26,EUR,No Exception
+PO-202600478,Anatolia Trading Co,Control Boards,2026-06-16,2026-07-03,2026-07-08,1697,1832,45.05,47.75,EUR,Multiple
+PO-202600479,Anatolia Trading Co,Mounting Hardware,2026-07-01,2026-07-13,2026-07-13,1182,1182,40.18,40.18,EUR,No Exception
+PO-202600480,Pacific Textiles Ltd,Cable Assemblies,2026-06-22,2026-07-09,2026-07-09,1000,1000,32.88,32.88,EUR,No Exception
+PO-202600481,Nordic Parts Supply,Vehicle ID Tags,2026-05-19,2026-06-02,2026-06-02,63,63,79.42,69.89,EUR,Price Variance
+PO-202600482,Pacific Textiles Ltd,Cable Assemblies,2026-04-15,2026-05-07,2026-05-07,1788,1788,63.39,63.39,EUR,No Exception
+PO-202600483,Rheinland Components AG,Mounting Hardware,2026-05-16,2026-06-08,2026-06-08,1057,1057,81.8,81.8,EUR,No Exception
+PO-202600484,Danube Packaging Solutions,Housing Components,2026-06-21,2026-07-03,2026-07-03,139,139,78.51,78.51,EUR,No Exception
+PO-202600485,Rheinland Components AG,Housing Components,2026-06-30,2026-07-21,2026-08-09,988,988,82.9,82.9,EUR,Delay
+PO-202600486,Rheinland Components AG,Cable Assemblies,2026-07-09,2026-07-21,2026-07-21,1262,1262,49.35,49.35,EUR,No Exception
+PO-202600487,Ostsee Maritime Services,Control Boards,2026-05-22,2026-06-10,2026-06-10,584,584,72.7,72.7,EUR,No Exception
+PO-202600488,Baltic Steel Works,RFID Modules,2026-06-21,2026-07-11,2026-07-11,977,830,24.94,24.94,EUR,Quantity Mismatch
+PO-202600489,Ostsee Maritime Services,RFID Modules,2026-06-03,2026-06-17,2026-06-17,266,266,16.06,16.06,EUR,No Exception
+PO-202600490,Anatolia Trading Co,RFID Modules,2026-06-08,2026-06-29,2026-06-29,1627,1627,19.63,19.63,EUR,No Exception
+PO-202600491,Baltic Steel Works,Vehicle ID Tags,2026-05-04,2026-05-16,2026-05-16,372,372,69.13,69.13,EUR,No Exception
+PO-202600492,Ostsee Maritime Services,Vehicle ID Tags,2026-05-04,2026-05-20,2026-05-20,1761,1620,73.17,73.17,EUR,Quantity Mismatch
+PO-202600493,Pacific Textiles Ltd,RFID Modules,2026-05-24,2026-06-12,2026-06-29,582,669,70.16,84.19,EUR,Multiple
+PO-202600494,Pacific Textiles Ltd,Sensor Units,2026-04-17,2026-05-11,2026-05-15,258,258,68.82,68.82,EUR,Delay
+PO-202600495,BlueHarbor Freight,Mounting Hardware,2026-05-15,2026-05-31,2026-05-31,1736,1736,35.55,35.55,EUR,No Exception
+PO-202600496,Alpine Precision Manufacturing,Sensor Units,2026-06-15,2026-06-27,2026-06-27,94,94,84.77,84.77,EUR,No Exception
+PO-202600497,BlueHarbor Freight,Vehicle ID Tags,2026-05-21,2026-06-02,2026-06-02,1903,1903,72.4,72.4,EUR,No Exception
+PO-202600498,Ostsee Maritime Services,Connectors,2026-04-29,2026-05-23,2026-05-23,153,153,16.36,16.36,EUR,No Exception
+PO-202600499,Anatolia Trading Co,Mounting Hardware,2026-05-27,2026-06-06,2026-06-06,833,708,58.87,58.87,EUR,Quantity Mismatch
+PO-202600500,Baltic Steel Works,Cable Assemblies,2026-04-26,2026-05-20,2026-05-20,1859,1859,14.76,14.76,EUR,No Exception
+PO-202600501,Nordwind Logistik GmbH,RFID Modules,2026-06-10,2026-06-29,2026-06-29,1071,1071,36.49,36.49,EUR,No Exception
+PO-202600502,Danube Packaging Solutions,Cable Assemblies,2026-04-17,2026-05-05,2026-05-05,834,834,13.82,13.82,EUR,No Exception
+PO-202600503,Danube Packaging Solutions,Connectors,2026-05-20,2026-05-30,2026-05-30,833,833,67.01,67.01,EUR,No Exception
+PO-202600504,Anatolia Trading Co,Sensor Units,2026-06-04,2026-06-25,2026-06-25,1919,1919,49.17,49.17,EUR,No Exception
+PO-202600505,Alpine Precision Manufacturing,Control Boards,2026-04-17,2026-04-27,2026-04-27,703,703,51.76,45.55,EUR,Price Variance
+PO-202600506,Anatolia Trading Co,Vehicle ID Tags,2026-06-11,2026-06-28,2026-06-28,376,376,10.76,10.76,EUR,No Exception
+PO-202600507,Nordic Parts Supply,Sensor Units,2026-04-27,2026-05-14,2026-05-14,1229,1229,72.34,72.34,EUR,No Exception
+PO-202600508,Nordic Parts Supply,Vehicle ID Tags,2026-05-26,2026-06-10,2026-06-10,534,534,51.38,51.38,EUR,No Exception
+PO-202600509,Danube Packaging Solutions,Mounting Hardware,2026-04-19,2026-05-10,2026-05-10,1990,2149,49.33,49.33,EUR,Quantity Mismatch
+PO-202600510,Danube Packaging Solutions,Connectors,2026-05-19,2026-06-03,2026-06-03,1054,790,5.63,5.63,EUR,Quantity Mismatch
+PO-202600511,Rheinland Components AG,Control Boards,2026-05-04,2026-05-14,2026-05-14,729,729,78.23,78.23,EUR,No Exception
+PO-202600512,Nordwind Logistik GmbH,Vehicle ID Tags,2026-05-14,2026-05-29,2026-05-29,1931,1931,68.7,68.7,EUR,No Exception
+PO-202600513,Nordic Parts Supply,RFID Modules,2026-06-22,2026-07-06,2026-07-25,1251,1251,60.64,60.64,EUR,Delay
+PO-202600514,BlueHarbor Freight,Control Boards,2026-05-19,2026-06-09,2026-06-09,1492,1492,80.21,80.21,EUR,No Exception
+PO-202600515,Danube Packaging Solutions,Control Boards,2026-06-21,2026-07-10,2026-07-28,710,653,13.76,12.93,EUR,Multiple
+PO-202600516,Rheinland Components AG,Sensor Units,2026-06-28,2026-07-15,2026-07-15,1413,1413,51.09,54.16,EUR,Price Variance
+PO-202600517,Baltic Steel Works,Vehicle ID Tags,2026-05-07,2026-05-17,2026-05-17,1993,1993,60.42,60.42,EUR,No Exception
+PO-202600518,Baltic Steel Works,Cable Assemblies,2026-04-22,2026-05-07,2026-05-07,1283,1283,28.75,28.75,EUR,No Exception
+PO-202600519,BlueHarbor Freight,Cable Assemblies,2026-04-16,2026-04-29,2026-04-29,1968,1968,43.44,43.44,EUR,No Exception
+PO-202600520,BlueHarbor Freight,Control Boards,2026-06-02,2026-06-23,2026-06-23,704,704,16.35,16.35,EUR,No Exception
+PO-202600521,BlueHarbor Freight,Control Boards,2026-07-13,2026-08-06,2026-08-06,73,73,24.38,24.38,EUR,No Exception
+PO-202600522,Ostsee Maritime Services,Connectors,2026-05-16,2026-06-03,2026-06-20,1661,1793,11.41,10.73,EUR,Multiple
+PO-202600523,Alpine Precision Manufacturing,RFID Modules,2026-06-12,2026-07-04,2026-07-25,769,653,47.55,44.7,EUR,Multiple
+PO-202600524,BlueHarbor Freight,RFID Modules,2026-06-24,2026-07-05,2026-07-05,653,653,4.16,4.16,EUR,No Exception
+PO-202600525,BlueHarbor Freight,Control Boards,2026-06-12,2026-07-02,2026-07-22,398,398,75.75,75.75,EUR,Delay
+PO-202600526,Rheinland Components AG,Housing Components,2026-06-21,2026-07-16,2026-07-16,1492,1492,5.06,5.06,EUR,No Exception
+PO-202600527,Pacific Textiles Ltd,Housing Components,2026-07-09,2026-07-24,2026-07-24,159,159,10.85,10.85,EUR,No Exception
+PO-202600528,Nordwind Logistik GmbH,Housing Components,2026-05-02,2026-05-20,2026-05-20,1402,1402,25.73,25.73,EUR,No Exception
+PO-202600529,Baltic Steel Works,Connectors,2026-04-16,2026-05-11,2026-05-23,364,364,7.0,7.0,EUR,Delay
+PO-202600530,Alpine Precision Manufacturing,RFID Modules,2026-04-28,2026-05-14,2026-05-14,248,248,4.62,4.07,EUR,Price Variance
+PO-202600531,Anatolia Trading Co,RFID Modules,2026-04-26,2026-05-15,2026-05-15,1657,1657,35.29,35.29,EUR,No Exception
+PO-202600532,Rheinland Components AG,Connectors,2026-06-14,2026-07-06,2026-07-06,428,428,33.11,33.11,EUR,No Exception
+PO-202600533,Anatolia Trading Co,Vehicle ID Tags,2026-06-04,2026-06-15,2026-06-15,589,589,38.78,38.78,EUR,No Exception
+PO-202600534,Ostsee Maritime Services,Cable Assemblies,2026-05-04,2026-05-18,2026-05-18,1590,1590,59.96,71.95,EUR,Price Variance
+PO-202600535,Danube Packaging Solutions,Connectors,2026-06-16,2026-06-27,2026-06-27,1771,1771,34.44,34.44,EUR,No Exception
+PO-202600536,Nordwind Logistik GmbH,Sensor Units,2026-06-23,2026-07-10,2026-07-10,1025,1025,27.16,27.16,EUR,No Exception
+PO-202600537,Pacific Textiles Ltd,Sensor Units,2026-04-30,2026-05-13,2026-05-13,1994,1694,64.97,64.97,EUR,Quantity Mismatch
+PO-202600538,Pacific Textiles Ltd,Sensor Units,2026-06-08,2026-06-19,2026-06-19,917,917,8.97,8.97,EUR,No Exception
+PO-202600539,BlueHarbor Freight,RFID Modules,2026-06-21,2026-07-09,2026-07-09,704,704,77.64,77.64,EUR,No Exception
+PO-202600540,Anatolia Trading Co,Connectors,2026-04-25,2026-05-17,2026-05-17,1189,1189,35.28,35.28,EUR,No Exception
+PO-202600541,Ostsee Maritime Services,RFID Modules,2026-06-27,2026-07-07,2026-07-07,1660,1660,60.28,60.28,EUR,No Exception
+PO-202600542,BlueHarbor Freight,RFID Modules,2026-07-10,2026-08-02,2026-08-02,356,356,14.73,14.73,EUR,No Exception
+PO-202600543,Nordic Parts Supply,Housing Components,2026-04-24,2026-05-07,2026-05-07,1659,1659,26.1,26.1,EUR,No Exception
+PO-202600544,Alpine Precision Manufacturing,Vehicle ID Tags,2026-04-17,2026-05-05,2026-05-05,834,834,56.52,56.52,EUR,No Exception
+PO-202600545,Ostsee Maritime Services,Vehicle ID Tags,2026-05-13,2026-05-28,2026-05-28,614,614,35.75,35.75,EUR,No Exception
+PO-202600546,Nordwind Logistik GmbH,Connectors,2026-06-14,2026-07-06,2026-07-06,1871,1871,75.01,75.01,EUR,No Exception
+PO-202600547,Anatolia Trading Co,Mounting Hardware,2026-07-10,2026-07-28,2026-07-28,1887,1887,33.23,33.23,EUR,No Exception
+PO-202600548,BlueHarbor Freight,Cable Assemblies,2026-05-20,2026-06-07,2026-06-07,1776,1776,43.06,43.06,EUR,No Exception
+PO-202600549,Nordic Parts Supply,Mounting Hardware,2026-06-18,2026-07-02,2026-07-02,665,665,82.87,82.87,EUR,No Exception
+PO-202600550,Pacific Textiles Ltd,Housing Components,2026-04-21,2026-05-14,2026-05-14,1288,1288,55.76,55.76,EUR,No Exception
+PO-202600551,Nordwind Logistik GmbH,Sensor Units,2026-06-16,2026-07-11,2026-07-11,1605,1605,45.11,45.11,EUR,No Exception
+PO-202600552,Danube Packaging Solutions,Vehicle ID Tags,2026-06-10,2026-06-22,2026-06-22,687,687,61.04,61.04,EUR,No Exception
+PO-202600553,Nordwind Logistik GmbH,Cable Assemblies,2026-04-24,2026-05-09,2026-05-09,444,444,74.7,74.7,EUR,No Exception
+PO-202600554,Pacific Textiles Ltd,Mounting Hardware,2026-06-23,2026-07-04,2026-07-04,984,984,6.67,6.67,EUR,No Exception
+PO-202600555,BlueHarbor Freight,Vehicle ID Tags,2026-06-30,2026-07-21,2026-07-21,1736,1736,40.8,40.8,EUR,No Exception
+PO-202600556,Alpine Precision Manufacturing,Control Boards,2026-06-08,2026-06-25,2026-06-25,812,812,42.82,42.82,EUR,No Exception
+PO-202600557,BlueHarbor Freight,Mounting Hardware,2026-04-25,2026-05-16,2026-05-16,384,384,71.61,71.61,EUR,No Exception
+PO-202600558,Pacific Textiles Ltd,Cable Assemblies,2026-07-12,2026-07-22,2026-07-22,841,841,6.6,6.6,EUR,No Exception
+PO-202600559,Danube Packaging Solutions,Vehicle ID Tags,2026-06-24,2026-07-11,2026-07-11,1437,1437,19.56,19.56,EUR,No Exception
+PO-202600560,Baltic Steel Works,Vehicle ID Tags,2026-05-16,2026-05-26,2026-05-26,1020,1020,77.7,77.7,EUR,No Exception
+PO-202600561,Anatolia Trading Co,Housing Components,2026-05-23,2026-06-09,2026-06-09,566,566,52.69,52.69,EUR,No Exception
+PO-202600562,Alpine Precision Manufacturing,Mounting Hardware,2026-05-18,2026-06-09,2026-06-09,1794,1794,31.27,31.27,EUR,No Exception
+PO-202600563,Nordic Parts Supply,Mounting Hardware,2026-05-30,2026-06-21,2026-06-21,1247,1247,10.94,10.94,EUR,No Exception
+PO-202600564,Anatolia Trading Co,Mounting Hardware,2026-05-15,2026-06-03,2026-06-03,1451,1451,11.42,12.11,EUR,Price Variance
+PO-202600565,Nordwind Logistik GmbH,Housing Components,2026-06-30,2026-07-19,2026-07-19,435,435,14.87,14.87,EUR,No Exception
+PO-202600566,Ostsee Maritime Services,Housing Components,2026-06-28,2026-07-18,2026-07-30,1444,1328,14.04,15.72,EUR,Multiple
+PO-202600567,Pacific Textiles Ltd,Control Boards,2026-04-24,2026-05-05,2026-05-05,1244,1244,60.92,60.92,EUR,No Exception
+PO-202600568,Nordic Parts Supply,Mounting Hardware,2026-07-10,2026-07-27,2026-07-27,1455,1455,46.61,46.61,EUR,No Exception
+PO-202600569,Anatolia Trading Co,RFID Modules,2026-06-11,2026-06-26,2026-06-26,1771,1771,56.75,56.75,EUR,No Exception
+PO-202600570,Danube Packaging Solutions,Sensor Units,2026-06-28,2026-07-23,2026-07-23,312,312,63.63,63.63,EUR,No Exception
+PO-202600571,Anatolia Trading Co,Housing Components,2026-06-17,2026-07-07,2026-07-07,1390,1390,9.87,9.87,EUR,No Exception
+PO-202600572,BlueHarbor Freight,Connectors,2026-05-24,2026-06-13,2026-06-13,811,811,24.0,24.0,EUR,No Exception
+PO-202600573,Baltic Steel Works,RFID Modules,2026-06-20,2026-07-01,2026-07-01,1824,1824,54.84,54.84,EUR,No Exception
+PO-202600574,Nordwind Logistik GmbH,Sensor Units,2026-07-10,2026-08-04,2026-08-23,1871,1721,18.55,20.78,EUR,Multiple
+PO-202600575,Alpine Precision Manufacturing,Sensor Units,2026-05-09,2026-05-23,2026-05-23,460,460,30.77,30.77,EUR,No Exception
+PO-202600576,Alpine Precision Manufacturing,Control Boards,2026-06-26,2026-07-16,2026-07-16,1816,1816,61.54,61.54,EUR,No Exception
+PO-202600577,Rheinland Components AG,Sensor Units,2026-06-02,2026-06-17,2026-06-17,691,691,54.85,51.56,EUR,Price Variance
+PO-202600578,Alpine Precision Manufacturing,Housing Components,2026-05-28,2026-06-22,2026-07-08,1658,1790,65.49,73.35,EUR,Multiple
+PO-202600579,Nordwind Logistik GmbH,Control Boards,2026-05-24,2026-06-03,2026-06-03,127,127,46.54,46.54,EUR,No Exception
+PO-202600580,Pacific Textiles Ltd,Cable Assemblies,2026-06-19,2026-07-05,2026-07-05,86,86,58.33,58.33,EUR,No Exception
+PO-202600581,Baltic Steel Works,Mounting Hardware,2026-05-09,2026-05-30,2026-05-30,689,689,13.14,13.14,EUR,No Exception
+PO-202600582,Anatolia Trading Co,Connectors,2026-06-30,2026-07-15,2026-07-15,183,183,70.47,70.47,EUR,No Exception
+PO-202600583,Nordic Parts Supply,Connectors,2026-06-28,2026-07-18,2026-07-18,938,938,75.76,75.76,EUR,No Exception
+PO-202600584,Ostsee Maritime Services,Vehicle ID Tags,2026-04-22,2026-05-13,2026-05-13,1586,1586,18.05,18.05,EUR,No Exception
+PO-202600585,Danube Packaging Solutions,Sensor Units,2026-07-03,2026-07-20,2026-08-10,509,509,62.49,62.49,EUR,Delay
+PO-202600586,Ostsee Maritime Services,Mounting Hardware,2026-05-06,2026-05-19,2026-05-19,800,800,61.17,61.17,EUR,No Exception
+PO-202600587,Nordwind Logistik GmbH,Vehicle ID Tags,2026-05-26,2026-06-06,2026-06-06,1266,1266,84.56,84.56,EUR,No Exception
+PO-202600588,Rheinland Components AG,Cable Assemblies,2026-06-08,2026-06-21,2026-06-21,903,903,39.16,43.86,EUR,Price Variance
+PO-202600589,Baltic Steel Works,Sensor Units,2026-05-19,2026-05-29,2026-05-29,666,666,37.22,44.66,EUR,Price Variance
+PO-202600590,Baltic Steel Works,RFID Modules,2026-04-17,2026-05-10,2026-05-10,1751,1751,76.64,76.64,EUR,No Exception
+PO-202600591,Baltic Steel Works,Cable Assemblies,2026-06-30,2026-07-19,2026-07-19,283,283,67.24,67.24,EUR,No Exception
+PO-202600592,Ostsee Maritime Services,Mounting Hardware,2026-05-01,2026-05-19,2026-05-19,1752,1752,45.66,45.66,EUR,No Exception
+PO-202600593,Alpine Precision Manufacturing,Control Boards,2026-05-04,2026-05-19,2026-05-19,130,130,47.72,47.72,EUR,No Exception
+PO-202600594,Alpine Precision Manufacturing,Sensor Units,2026-06-25,2026-07-12,2026-08-02,55,55,3.55,3.55,EUR,Delay
+PO-202600595,BlueHarbor Freight,Mounting Hardware,2026-05-15,2026-05-27,2026-05-27,1646,1646,44.72,44.72,EUR,No Exception
+PO-202600596,Alpine Precision Manufacturing,Vehicle ID Tags,2026-07-03,2026-07-20,2026-07-20,985,985,84.06,84.06,EUR,No Exception
+PO-202600597,Nordic Parts Supply,Housing Components,2026-06-17,2026-06-30,2026-06-30,1715,1715,16.91,17.92,EUR,Price Variance
+PO-202600598,Nordwind Logistik GmbH,Sensor Units,2026-05-09,2026-05-22,2026-05-22,244,244,72.73,72.73,EUR,No Exception
+PO-202600599,Baltic Steel Works,Mounting Hardware,2026-04-15,2026-04-30,2026-04-30,723,723,32.0,32.0,EUR,No Exception
+PO-202600600,Ostsee Maritime Services,Housing Components,2026-07-09,2026-07-21,2026-07-21,813,813,69.73,69.73,EUR,No Exception
+PO-202600601,Alpine Precision Manufacturing,Housing Components,2026-04-22,2026-05-16,2026-05-16,606,606,71.45,71.45,EUR,No Exception
+PO-202600602,Rheinland Components AG,RFID Modules,2026-06-18,2026-07-03,2026-07-03,281,281,13.43,13.43,EUR,No Exception
+PO-202600603,Alpine Precision Manufacturing,Sensor Units,2026-05-28,2026-06-20,2026-06-20,1916,1916,51.24,51.24,EUR,No Exception
+PO-202600604,Alpine Precision Manufacturing,RFID Modules,2026-06-22,2026-07-14,2026-07-14,1645,1776,32.08,32.08,EUR,Quantity Mismatch
+PO-202600605,Nordic Parts Supply,Vehicle ID Tags,2026-06-16,2026-07-09,2026-07-09,952,952,6.29,6.29,EUR,No Exception
+PO-202600606,Baltic Steel Works,RFID Modules,2026-06-12,2026-06-29,2026-06-29,1421,1421,74.53,74.53,EUR,No Exception
+PO-202600607,Ostsee Maritime Services,Sensor Units,2026-05-29,2026-06-21,2026-06-21,1405,1405,62.45,62.45,EUR,No Exception
+PO-202600608,Alpine Precision Manufacturing,Control Boards,2026-06-25,2026-07-06,2026-07-24,73,62,55.58,48.91,EUR,Multiple
+PO-202600609,Ostsee Maritime Services,Housing Components,2026-04-23,2026-05-10,2026-05-10,727,836,82.54,82.54,EUR,Quantity Mismatch
+PO-202600610,Alpine Precision Manufacturing,RFID Modules,2026-05-04,2026-05-21,2026-05-21,211,211,40.38,40.38,EUR,No Exception
+PO-202600611,Nordwind Logistik GmbH,RFID Modules,2026-06-16,2026-07-11,2026-07-11,965,965,28.58,28.58,EUR,No Exception
+PO-202600612,BlueHarbor Freight,Mounting Hardware,2026-05-12,2026-06-03,2026-06-03,894,894,5.46,5.46,EUR,No Exception
+PO-202600613,Nordic Parts Supply,Vehicle ID Tags,2026-06-06,2026-06-22,2026-06-22,1390,1390,57.9,57.9,EUR,No Exception
+PO-202600614,Baltic Steel Works,Connectors,2026-05-27,2026-06-13,2026-06-13,1779,1779,39.99,39.99,EUR,No Exception
+PO-202600615,Nordic Parts Supply,Control Boards,2026-06-01,2026-06-22,2026-06-22,1516,1137,39.83,39.83,EUR,Quantity Mismatch
+PO-202600616,Nordwind Logistik GmbH,Sensor Units,2026-05-23,2026-06-11,2026-06-11,1171,1171,45.56,45.56,EUR,No Exception
+PO-202600617,Ostsee Maritime Services,RFID Modules,2026-06-21,2026-07-16,2026-07-16,337,337,70.3,70.3,EUR,No Exception
+PO-202600618,Nordic Parts Supply,RFID Modules,2026-05-14,2026-06-01,2026-06-10,1301,1405,18.66,17.54,EUR,Multiple
+PO-202600619,Baltic Steel Works,RFID Modules,2026-06-17,2026-07-10,2026-07-10,145,145,78.95,78.95,EUR,No Exception
+PO-202600620,Rheinland Components AG,Connectors,2026-05-09,2026-06-02,2026-06-02,986,986,56.82,56.82,EUR,No Exception
+PO-202600621,Ostsee Maritime Services,Connectors,2026-05-07,2026-05-17,2026-05-17,1136,1136,63.24,63.24,EUR,No Exception
+PO-202600622,Rheinland Components AG,RFID Modules,2026-04-25,2026-05-10,2026-05-10,1466,1466,50.23,50.23,EUR,No Exception
+PO-202600623,Danube Packaging Solutions,Housing Components,2026-05-02,2026-05-24,2026-05-24,1396,1396,52.05,52.05,EUR,No Exception
+PO-202600624,Anatolia Trading Co,Housing Components,2026-04-25,2026-05-18,2026-05-18,1297,1297,78.06,78.06,EUR,No Exception
+PO-202600625,Nordic Parts Supply,Cable Assemblies,2026-06-02,2026-06-22,2026-07-11,652,599,39.86,47.83,EUR,Multiple
+PO-202600626,Nordic Parts Supply,Sensor Units,2026-06-22,2026-07-08,2026-07-08,479,479,53.99,53.99,EUR,No Exception
+PO-202600627,BlueHarbor Freight,Control Boards,2026-05-01,2026-05-16,2026-05-16,1081,1081,47.26,47.26,EUR,No Exception
+PO-202600628,Ostsee Maritime Services,Mounting Hardware,2026-05-04,2026-05-29,2026-05-29,1243,1243,49.58,49.58,EUR,No Exception
+PO-202600629,Pacific Textiles Ltd,Mounting Hardware,2026-05-28,2026-06-20,2026-06-27,1705,1278,3.55,3.12,EUR,Multiple
+PO-202600630,Pacific Textiles Ltd,Vehicle ID Tags,2026-06-19,2026-07-04,2026-07-16,636,636,58.88,58.88,EUR,Delay
+PO-202600631,Danube Packaging Solutions,Cable Assemblies,2026-07-11,2026-08-01,2026-08-01,1717,1717,39.84,39.84,EUR,No Exception
+PO-202600632,Anatolia Trading Co,Vehicle ID Tags,2026-06-01,2026-06-23,2026-06-23,536,536,44.65,44.65,EUR,No Exception
+PO-202600633,Nordic Parts Supply,Vehicle ID Tags,2026-05-10,2026-06-01,2026-06-01,843,843,36.87,36.87,EUR,No Exception
+PO-202600634,Alpine Precision Manufacturing,Cable Assemblies,2026-04-24,2026-05-04,2026-05-04,1573,1573,23.24,23.24,EUR,No Exception
+PO-202600635,Pacific Textiles Ltd,Cable Assemblies,2026-05-02,2026-05-23,2026-05-23,1596,1596,51.04,51.04,EUR,No Exception
+PO-202600636,Rheinland Components AG,Sensor Units,2026-05-05,2026-05-24,2026-05-24,969,969,17.14,17.14,EUR,No Exception
+PO-202600637,Anatolia Trading Co,Sensor Units,2026-05-01,2026-05-14,2026-05-14,822,822,5.85,5.85,EUR,No Exception
+PO-202600638,Nordic Parts Supply,Vehicle ID Tags,2026-04-16,2026-05-01,2026-05-08,1246,934,72.3,67.96,EUR,Multiple
+PO-202600639,BlueHarbor Freight,Control Boards,2026-06-02,2026-06-21,2026-06-21,1054,1054,67.67,67.67,EUR,No Exception
+PO-202600640,Rheinland Components AG,Housing Components,2026-05-09,2026-05-26,2026-05-26,426,426,45.45,45.45,EUR,No Exception
+PO-202600641,Nordic Parts Supply,Control Boards,2026-07-11,2026-08-02,2026-08-02,238,238,31.33,31.33,EUR,No Exception
+PO-202600642,Danube Packaging Solutions,Connectors,2026-06-03,2026-06-24,2026-06-24,651,651,20.52,20.52,EUR,No Exception
+PO-202600643,Baltic Steel Works,Cable Assemblies,2026-06-16,2026-06-26,2026-06-26,284,284,57.69,57.69,EUR,No Exception
+PO-202600644,BlueHarbor Freight,Housing Components,2026-04-26,2026-05-07,2026-05-07,1447,1447,75.57,75.57,EUR,No Exception
+PO-202600645,Danube Packaging Solutions,Connectors,2026-07-02,2026-07-20,2026-07-20,1156,1156,62.23,74.68,EUR,Price Variance
+PO-202600646,Nordic Parts Supply,RFID Modules,2026-05-29,2026-06-23,2026-06-23,139,139,26.96,26.96,EUR,No Exception
+PO-202600647,Danube Packaging Solutions,Vehicle ID Tags,2026-07-02,2026-07-15,2026-07-15,392,392,82.66,82.66,EUR,No Exception
+PO-202600648,Ostsee Maritime Services,RFID Modules,2026-06-05,2026-06-17,2026-06-17,481,481,57.8,57.8,EUR,No Exception
+PO-202600649,Ostsee Maritime Services,RFID Modules,2026-05-27,2026-06-12,2026-06-12,1151,1151,70.87,70.87,EUR,No Exception
+PO-202600650,BlueHarbor Freight,RFID Modules,2026-05-24,2026-06-07,2026-06-07,98,98,40.39,40.39,EUR,No Exception
+PO-202600651,Baltic Steel Works,Cable Assemblies,2026-05-01,2026-05-12,2026-05-12,414,414,68.02,68.02,EUR,No Exception
+PO-202600652,Ostsee Maritime Services,Control Boards,2026-04-19,2026-05-07,2026-05-07,884,884,34.51,34.51,EUR,No Exception
+PO-202600653,Baltic Steel Works,RFID Modules,2026-07-08,2026-07-18,2026-07-18,847,847,58.05,58.05,EUR,No Exception
+PO-202600654,Danube Packaging Solutions,RFID Modules,2026-05-27,2026-06-07,2026-06-07,1485,1485,72.48,72.48,EUR,No Exception
+PO-202600655,Anatolia Trading Co,Connectors,2026-06-27,2026-07-16,2026-07-16,1661,1661,59.08,59.08,EUR,No Exception
+PO-202600656,Pacific Textiles Ltd,Sensor Units,2026-05-21,2026-06-12,2026-06-12,859,987,70.33,70.33,EUR,Quantity Mismatch
+PO-202600657,Rheinland Components AG,Mounting Hardware,2026-04-21,2026-05-13,2026-05-13,1681,1681,68.29,68.29,EUR,No Exception
+PO-202600658,Rheinland Components AG,RFID Modules,2026-06-10,2026-07-01,2026-07-01,1994,1994,3.42,3.42,EUR,No Exception
+PO-202600659,Danube Packaging Solutions,RFID Modules,2026-04-19,2026-04-30,2026-04-30,60,60,49.75,49.75,EUR,No Exception
+PO-202600660,Nordic Parts Supply,Cable Assemblies,2026-04-28,2026-05-17,2026-05-17,480,480,64.23,64.23,EUR,No Exception
+PO-202600661,Rheinland Components AG,Sensor Units,2026-06-04,2026-06-27,2026-06-27,1904,1904,55.79,55.79,EUR,No Exception
+PO-202600662,Rheinland Components AG,Vehicle ID Tags,2026-05-12,2026-05-29,2026-05-29,1313,1313,71.37,71.37,EUR,No Exception
+PO-202600663,BlueHarbor Freight,Mounting Hardware,2026-07-13,2026-08-06,2026-08-06,1370,1370,47.85,47.85,EUR,No Exception
+PO-202600664,Nordic Parts Supply,Control Boards,2026-04-25,2026-05-08,2026-05-08,454,454,62.36,62.36,EUR,No Exception
+PO-202600665,Nordic Parts Supply,Connectors,2026-06-22,2026-07-06,2026-07-15,1424,1424,56.58,56.58,EUR,Delay
+PO-202600666,Baltic Steel Works,Sensor Units,2026-06-08,2026-07-02,2026-07-02,722,722,53.35,53.35,EUR,No Exception
+PO-202600667,Nordwind Logistik GmbH,Control Boards,2026-06-25,2026-07-16,2026-07-16,1704,1704,28.6,28.6,EUR,No Exception
+PO-202600668,Ostsee Maritime Services,Mounting Hardware,2026-05-05,2026-05-22,2026-05-22,1659,1659,20.78,20.78,EUR,No Exception
+PO-202600669,Alpine Precision Manufacturing,Connectors,2026-06-01,2026-06-22,2026-06-22,325,325,58.57,58.57,EUR,No Exception
+PO-202600670,BlueHarbor Freight,Sensor Units,2026-05-25,2026-06-18,2026-06-18,784,784,66.42,66.42,EUR,No Exception
+PO-202600671,Danube Packaging Solutions,Cable Assemblies,2026-05-24,2026-06-05,2026-06-05,1773,1773,25.65,25.65,EUR,No Exception
+PO-202600672,Danube Packaging Solutions,Vehicle ID Tags,2026-07-01,2026-07-19,2026-07-22,1552,1552,75.62,75.62,EUR,Delay
+PO-202600673,Danube Packaging Solutions,Mounting Hardware,2026-07-13,2026-08-04,2026-08-04,1625,1625,51.18,51.18,EUR,No Exception
+PO-202600674,Pacific Textiles Ltd,Mounting Hardware,2026-05-12,2026-06-06,2026-06-06,1389,1389,66.45,66.45,EUR,No Exception
+PO-202600675,Nordwind Logistik GmbH,Cable Assemblies,2026-06-09,2026-06-23,2026-06-23,1001,1001,43.84,52.61,EUR,Price Variance
+PO-202600676,Rheinland Components AG,Sensor Units,2026-06-08,2026-06-23,2026-06-23,1600,1600,44.92,44.92,EUR,No Exception
+PO-202600677,Alpine Precision Manufacturing,Cable Assemblies,2026-06-20,2026-07-15,2026-07-15,1973,1973,32.1,32.1,EUR,No Exception
+PO-202600678,Nordic Parts Supply,Housing Components,2026-07-09,2026-07-21,2026-07-21,591,679,32.98,32.98,EUR,Quantity Mismatch
+PO-202600679,Danube Packaging Solutions,Mounting Hardware,2026-05-03,2026-05-28,2026-05-28,1929,1929,40.01,35.21,EUR,Price Variance
+PO-202600680,Danube Packaging Solutions,Mounting Hardware,2026-05-03,2026-05-21,2026-06-04,1235,1420,47.41,41.72,EUR,Multiple
+PO-202600681,Nordic Parts Supply,Connectors,2026-06-13,2026-07-05,2026-07-05,1908,1908,20.89,20.89,EUR,No Exception
+PO-202600682,Rheinland Components AG,Connectors,2026-04-29,2026-05-24,2026-05-24,1866,1866,52.35,52.35,EUR,No Exception
+PO-202600683,Pacific Textiles Ltd,Sensor Units,2026-04-30,2026-05-15,2026-05-15,521,521,8.86,8.86,EUR,No Exception
+PO-202600684,BlueHarbor Freight,Cable Assemblies,2026-04-21,2026-05-06,2026-05-06,372,372,32.38,32.38,EUR,No Exception
+PO-202600685,Rheinland Components AG,Housing Components,2026-04-15,2026-05-08,2026-05-26,1711,1454,29.74,35.69,EUR,Multiple
+PO-202600686,Rheinland Components AG,Sensor Units,2026-05-25,2026-06-04,2026-06-04,549,549,6.06,6.06,EUR,No Exception
+PO-202600687,Danube Packaging Solutions,Housing Components,2026-06-07,2026-06-18,2026-06-18,1874,1874,49.71,46.73,EUR,Price Variance
+PO-202600688,Anatolia Trading Co,RFID Modules,2026-05-11,2026-05-21,2026-05-21,1849,1849,61.86,61.86,EUR,No Exception
+PO-202600689,Alpine Precision Manufacturing,Sensor Units,2026-05-05,2026-05-21,2026-05-21,969,969,52.54,52.54,EUR,No Exception
+PO-202600690,Danube Packaging Solutions,Mounting Hardware,2026-06-17,2026-07-04,2026-07-04,1750,2012,36.39,36.39,EUR,Quantity Mismatch
+PO-202600691,Baltic Steel Works,RFID Modules,2026-06-17,2026-07-02,2026-07-02,1533,1533,59.06,59.06,EUR,No Exception
+PO-202600692,Danube Packaging Solutions,Housing Components,2026-05-25,2026-06-11,2026-06-11,824,947,34.3,34.3,EUR,Quantity Mismatch
+PO-202600693,Baltic Steel Works,Vehicle ID Tags,2026-06-15,2026-06-29,2026-06-29,1290,1290,10.44,10.44,EUR,No Exception
+PO-202600694,Danube Packaging Solutions,Housing Components,2026-07-07,2026-07-20,2026-08-05,240,240,42.28,42.28,EUR,Delay
+PO-202600695,Pacific Textiles Ltd,Connectors,2026-06-24,2026-07-15,2026-07-15,1841,1841,6.08,6.08,EUR,No Exception
+PO-202600696,Baltic Steel Works,RFID Modules,2026-06-10,2026-07-02,2026-07-02,767,767,51.1,51.1,EUR,No Exception
+PO-202600697,BlueHarbor Freight,Mounting Hardware,2026-06-13,2026-07-06,2026-07-06,324,324,23.5,23.5,EUR,No Exception
+PO-202600698,Nordwind Logistik GmbH,RFID Modules,2026-07-08,2026-07-31,2026-07-31,577,577,18.09,18.09,EUR,No Exception
+PO-202600699,Nordic Parts Supply,Housing Components,2026-05-23,2026-06-02,2026-06-02,818,818,56.5,56.5,EUR,No Exception
+PO-202600700,Anatolia Trading Co,Mounting Hardware,2026-06-03,2026-06-24,2026-06-24,268,268,15.27,15.27,EUR,No Exception
+PO-202600701,Ostsee Maritime Services,Cable Assemblies,2026-06-12,2026-07-05,2026-07-05,1206,1206,32.67,32.67,EUR,No Exception
+PO-202600702,Nordic Parts Supply,Connectors,2026-07-05,2026-07-28,2026-07-28,1180,1180,67.16,67.16,EUR,No Exception
+PO-202600703,Ostsee Maritime Services,Sensor Units,2026-06-28,2026-07-16,2026-07-16,678,678,50.16,50.16,EUR,No Exception
+PO-202600704,Rheinland Components AG,RFID Modules,2026-04-21,2026-05-04,2026-05-04,1581,1581,21.46,21.46,EUR,No Exception
+PO-202600705,Danube Packaging Solutions,Vehicle ID Tags,2026-04-29,2026-05-15,2026-05-15,1091,1091,35.55,35.55,EUR,No Exception
+PO-202600706,Alpine Precision Manufacturing,Housing Components,2026-05-12,2026-05-27,2026-06-03,846,846,82.08,82.08,EUR,Delay
+PO-202600707,Baltic Steel Works,Vehicle ID Tags,2026-06-21,2026-07-03,2026-07-03,181,181,24.21,24.21,EUR,No Exception
+PO-202600708,Danube Packaging Solutions,Mounting Hardware,2026-06-05,2026-06-27,2026-06-27,1956,1956,83.72,83.72,EUR,No Exception
+PO-202600709,Danube Packaging Solutions,Mounting Hardware,2026-05-10,2026-05-21,2026-06-07,1986,1489,66.32,62.34,EUR,Multiple
+PO-202600710,Pacific Textiles Ltd,Sensor Units,2026-04-26,2026-05-12,2026-05-12,118,118,67.18,67.18,EUR,No Exception
+PO-202600711,Anatolia Trading Co,Housing Components,2026-06-15,2026-06-26,2026-06-26,786,589,22.24,22.24,EUR,Quantity Mismatch
+PO-202600712,Danube Packaging Solutions,Vehicle ID Tags,2026-06-16,2026-07-07,2026-07-07,1421,1421,35.1,35.1,EUR,No Exception
+PO-202600713,Danube Packaging Solutions,Control Boards,2026-07-08,2026-07-20,2026-07-20,1932,1932,9.94,9.94,EUR,No Exception
+PO-202600714,Pacific Textiles Ltd,Connectors,2026-05-30,2026-06-20,2026-06-20,1720,1720,25.31,25.31,EUR,No Exception
+PO-202600715,BlueHarbor Freight,Mounting Hardware,2026-05-29,2026-06-20,2026-07-10,1227,1227,2.88,2.88,EUR,Delay
+PO-202600716,Anatolia Trading Co,Mounting Hardware,2026-04-22,2026-05-12,2026-05-12,1989,1989,12.15,12.15,EUR,No Exception
+PO-202600717,Nordic Parts Supply,Connectors,2026-04-18,2026-05-12,2026-05-12,822,822,48.96,48.96,EUR,No Exception
+PO-202600718,BlueHarbor Freight,Housing Components,2026-05-23,2026-06-16,2026-06-27,1886,1886,50.91,50.91,EUR,Delay
+PO-202600719,Ostsee Maritime Services,Control Boards,2026-05-14,2026-05-31,2026-05-31,1436,1436,60.35,60.35,EUR,No Exception
+PO-202600720,BlueHarbor Freight,Housing Components,2026-05-07,2026-05-17,2026-05-17,1485,1485,71.15,71.15,EUR,No Exception
+PO-202600721,Pacific Textiles Ltd,Mounting Hardware,2026-04-23,2026-05-13,2026-05-13,205,205,48.25,51.15,EUR,Price Variance
+PO-202600722,Pacific Textiles Ltd,Connectors,2026-07-10,2026-07-25,2026-07-25,1989,1989,64.06,64.06,EUR,No Exception
+PO-202600723,Pacific Textiles Ltd,Cable Assemblies,2026-06-29,2026-07-15,2026-07-15,530,530,63.17,63.17,EUR,No Exception
+PO-202600724,Rheinland Components AG,RFID Modules,2026-06-05,2026-06-21,2026-06-21,1759,1759,23.1,23.1,EUR,No Exception
+PO-202600725,Alpine Precision Manufacturing,Vehicle ID Tags,2026-07-09,2026-07-22,2026-07-22,1934,1934,8.98,8.98,EUR,No Exception
+PO-202600726,Alpine Precision Manufacturing,Mounting Hardware,2026-07-13,2026-07-24,2026-07-24,1786,1786,42.29,42.29,EUR,No Exception
+PO-202600727,Anatolia Trading Co,Housing Components,2026-06-14,2026-07-09,2026-07-09,424,424,83.71,83.71,EUR,No Exception
+PO-202600728,Danube Packaging Solutions,Control Boards,2026-05-09,2026-05-26,2026-06-13,1586,1823,50.07,44.06,EUR,Multiple
+PO-202600729,Alpine Precision Manufacturing,Control Boards,2026-04-18,2026-05-10,2026-05-29,1812,1812,59.12,59.12,EUR,Delay
+PO-202600730,BlueHarbor Freight,Control Boards,2026-06-22,2026-07-02,2026-07-02,74,74,58.11,58.11,EUR,No Exception
+PO-202600731,Anatolia Trading Co,Cable Assemblies,2026-05-27,2026-06-17,2026-06-17,1304,1304,73.6,73.6,EUR,No Exception
+PO-202600732,Rheinland Components AG,Connectors,2026-06-12,2026-06-30,2026-06-30,1015,1015,81.58,81.58,EUR,No Exception
+PO-202600733,Nordic Parts Supply,Housing Components,2026-07-06,2026-07-29,2026-07-29,481,481,37.08,37.08,EUR,No Exception
+PO-202600734,Anatolia Trading Co,Cable Assemblies,2026-05-01,2026-05-19,2026-05-19,973,729,17.34,17.34,EUR,Quantity Mismatch
+PO-202600735,Nordwind Logistik GmbH,Sensor Units,2026-06-06,2026-06-29,2026-06-29,1803,1947,33.92,33.92,EUR,Quantity Mismatch
+PO-202600736,Danube Packaging Solutions,Control Boards,2026-06-11,2026-07-04,2026-07-04,1073,1073,13.59,13.59,EUR,No Exception
+PO-202600737,Nordwind Logistik GmbH,Housing Components,2026-05-29,2026-06-23,2026-06-23,664,664,23.21,23.21,EUR,No Exception
+PO-202600738,Anatolia Trading Co,Connectors,2026-04-23,2026-05-06,2026-05-06,1464,1464,15.98,15.98,EUR,No Exception
+PO-202600739,Nordic Parts Supply,Mounting Hardware,2026-05-16,2026-05-29,2026-05-29,971,971,63.93,63.93,EUR,No Exception
+PO-202600740,Baltic Steel Works,Cable Assemblies,2026-05-14,2026-06-04,2026-06-04,90,90,36.47,36.47,EUR,No Exception
+PO-202600741,Danube Packaging Solutions,Connectors,2026-06-14,2026-06-29,2026-06-29,1648,1648,25.98,25.98,EUR,No Exception
+PO-202600742,Alpine Precision Manufacturing,Sensor Units,2026-07-01,2026-07-25,2026-07-25,1871,1871,8.97,8.97,EUR,No Exception
+PO-202600743,Baltic Steel Works,Housing Components,2026-05-14,2026-05-29,2026-05-29,1361,1361,69.14,69.14,EUR,No Exception
+PO-202600744,Nordic Parts Supply,Mounting Hardware,2026-06-16,2026-06-28,2026-06-28,212,212,15.86,15.86,EUR,No Exception
+PO-202600745,Alpine Precision Manufacturing,Control Boards,2026-05-10,2026-05-28,2026-05-28,1289,1289,55.68,55.68,EUR,No Exception
+PO-202600746,Rheinland Components AG,Cable Assemblies,2026-07-09,2026-08-02,2026-08-02,897,897,16.3,16.3,EUR,No Exception
+PO-202600747,Pacific Textiles Ltd,Sensor Units,2026-06-27,2026-07-15,2026-07-15,1976,1976,63.87,63.87,EUR,No Exception
+PO-202600748,Alpine Precision Manufacturing,Vehicle ID Tags,2026-06-03,2026-06-25,2026-06-25,260,260,10.38,10.38,EUR,No Exception
+PO-202600749,BlueHarbor Freight,RFID Modules,2026-05-25,2026-06-04,2026-06-04,1628,1628,35.25,35.25,EUR,No Exception
+PO-202600750,Ostsee Maritime Services,Mounting Hardware,2026-05-13,2026-05-31,2026-05-31,1315,1315,15.31,15.31,EUR,No Exception
+PO-202600751,Rheinland Components AG,Sensor Units,2026-05-14,2026-05-31,2026-05-31,556,556,63.35,63.35,EUR,No Exception
+PO-202600752,Nordic Parts Supply,Connectors,2026-07-11,2026-07-26,2026-07-26,108,108,5.4,5.4,EUR,No Exception
+PO-202600753,Alpine Precision Manufacturing,Sensor Units,2026-05-21,2026-06-14,2026-06-14,1833,1833,47.1,47.1,EUR,No Exception
+PO-202600754,Baltic Steel Works,Housing Components,2026-05-31,2026-06-15,2026-06-15,1260,1260,51.8,51.8,EUR,No Exception
+PO-202600755,BlueHarbor Freight,Connectors,2026-07-12,2026-07-31,2026-07-31,1911,1911,31.14,31.14,EUR,No Exception
+PO-202600756,Danube Packaging Solutions,Sensor Units,2026-06-13,2026-07-02,2026-07-05,799,799,36.51,36.51,EUR,Delay
+PO-202600757,Ostsee Maritime Services,Mounting Hardware,2026-06-02,2026-06-23,2026-07-11,637,586,41.21,36.26,EUR,Multiple
+PO-202600758,Ostsee Maritime Services,Housing Components,2026-05-22,2026-06-08,2026-06-08,1681,1681,3.1,3.1,EUR,No Exception
+PO-202600759,Ostsee Maritime Services,Housing Components,2026-05-01,2026-05-23,2026-05-23,561,561,15.97,15.97,EUR,No Exception
+PO-202600760,Danube Packaging Solutions,Mounting Hardware,2026-05-17,2026-06-03,2026-06-03,588,588,9.03,9.03,EUR,No Exception
+PO-202600761,Ostsee Maritime Services,Cable Assemblies,2026-06-22,2026-07-11,2026-07-11,1378,1378,63.79,63.79,EUR,No Exception
+PO-202600762,Alpine Precision Manufacturing,Cable Assemblies,2026-06-10,2026-06-22,2026-07-09,423,389,13.77,16.52,EUR,Multiple
+PO-202600763,Nordwind Logistik GmbH,Sensor Units,2026-06-22,2026-07-12,2026-07-12,89,89,15.05,15.05,EUR,No Exception
+PO-202600764,Nordwind Logistik GmbH,Cable Assemblies,2026-05-03,2026-05-16,2026-05-16,627,627,24.71,24.71,EUR,No Exception
+PO-202600765,Ostsee Maritime Services,Mounting Hardware,2026-06-03,2026-06-15,2026-06-15,358,358,3.71,3.71,EUR,No Exception
+PO-202600766,Nordic Parts Supply,RFID Modules,2026-07-07,2026-08-01,2026-08-01,810,810,40.75,40.75,EUR,No Exception
+PO-202600767,Danube Packaging Solutions,Connectors,2026-05-24,2026-06-07,2026-06-07,164,164,24.49,24.49,EUR,No Exception
+PO-202600768,Ostsee Maritime Services,Vehicle ID Tags,2026-06-16,2026-07-01,2026-07-01,443,443,76.4,76.4,EUR,No Exception
+PO-202600769,Alpine Precision Manufacturing,Cable Assemblies,2026-04-25,2026-05-08,2026-05-08,1623,1623,61.46,61.46,EUR,No Exception
+PO-202600770,Danube Packaging Solutions,Cable Assemblies,2026-07-11,2026-07-22,2026-07-22,457,457,40.52,40.52,EUR,No Exception
+PO-202600771,Nordic Parts Supply,Sensor Units,2026-06-08,2026-07-03,2026-07-03,846,846,58.72,58.72,EUR,No Exception
+PO-202600772,Anatolia Trading Co,Connectors,2026-05-06,2026-05-17,2026-05-17,1575,1575,79.84,79.84,EUR,No Exception
+PO-202600773,Pacific Textiles Ltd,Housing Components,2026-04-29,2026-05-18,2026-05-18,456,342,32.24,32.24,EUR,Quantity Mismatch
+PO-202600774,BlueHarbor Freight,Housing Components,2026-06-03,2026-06-23,2026-06-23,80,80,16.31,16.31,EUR,No Exception
+PO-202600775,Alpine Precision Manufacturing,Sensor Units,2026-06-03,2026-06-20,2026-06-20,68,68,82.43,82.43,EUR,No Exception
+PO-202600776,Nordwind Logistik GmbH,Vehicle ID Tags,2026-04-23,2026-05-14,2026-05-27,1628,1628,9.88,9.88,EUR,Delay
+PO-202600777,BlueHarbor Freight,Sensor Units,2026-07-13,2026-08-03,2026-08-03,1370,1370,15.2,15.2,EUR,No Exception
+PO-202600778,Nordic Parts Supply,Connectors,2026-07-06,2026-07-31,2026-07-31,526,526,28.63,28.63,EUR,No Exception
+PO-202600779,Rheinland Components AG,Mounting Hardware,2026-05-26,2026-06-11,2026-06-11,93,93,59.36,59.36,EUR,No Exception
+PO-202600780,Danube Packaging Solutions,Connectors,2026-04-25,2026-05-06,2026-05-06,1043,1043,60.8,60.8,EUR,No Exception
+PO-202600781,Alpine Precision Manufacturing,Mounting Hardware,2026-06-28,2026-07-14,2026-07-14,1210,1210,17.9,17.9,EUR,No Exception
+PO-202600782,Anatolia Trading Co,Control Boards,2026-05-29,2026-06-13,2026-06-13,191,191,46.32,46.32,EUR,No Exception
+PO-202600783,Rheinland Components AG,Vehicle ID Tags,2026-06-18,2026-07-12,2026-07-12,51,51,66.51,66.51,EUR,No Exception
+PO-202600784,BlueHarbor Freight,Housing Components,2026-05-30,2026-06-20,2026-06-20,1639,1639,53.67,53.67,EUR,No Exception
+PO-202600785,Rheinland Components AG,Mounting Hardware,2026-05-09,2026-05-25,2026-05-25,1123,1123,58.87,58.87,EUR,No Exception
+PO-202600786,Rheinland Components AG,Sensor Units,2026-06-29,2026-07-19,2026-07-23,889,889,55.37,55.37,EUR,Delay
+PO-202600787,Nordwind Logistik GmbH,Housing Components,2026-07-12,2026-07-23,2026-07-23,463,463,11.33,11.33,EUR,No Exception
+PO-202600788,Nordwind Logistik GmbH,Control Boards,2026-05-06,2026-05-31,2026-05-31,1126,1126,53.98,53.98,EUR,No Exception
+PO-202600789,BlueHarbor Freight,Connectors,2026-06-03,2026-06-20,2026-06-20,1290,1393,61.72,61.72,EUR,Quantity Mismatch
+PO-202600790,Ostsee Maritime Services,Control Boards,2026-05-19,2026-05-30,2026-05-30,789,789,48.54,48.54,EUR,No Exception
+PO-202600791,BlueHarbor Freight,Mounting Hardware,2026-07-06,2026-07-17,2026-07-17,1736,1736,53.4,53.4,EUR,No Exception
+PO-202600792,BlueHarbor Freight,Cable Assemblies,2026-05-30,2026-06-11,2026-06-11,1984,1984,20.31,20.31,EUR,No Exception
+PO-202600793,Baltic Steel Works,Sensor Units,2026-07-03,2026-07-25,2026-07-25,438,438,18.43,18.43,EUR,No Exception
+PO-202600794,Nordic Parts Supply,Connectors,2026-07-01,2026-07-24,2026-07-24,1578,1578,11.2,11.2,EUR,No Exception
+PO-202600795,Danube Packaging Solutions,Housing Components,2026-05-09,2026-06-01,2026-06-01,1858,1858,11.09,11.09,EUR,No Exception
+PO-202600796,Alpine Precision Manufacturing,Control Boards,2026-06-25,2026-07-15,2026-07-15,1396,1396,15.55,15.55,EUR,No Exception
+PO-202600797,Nordic Parts Supply,Housing Components,2026-05-22,2026-06-11,2026-06-11,1176,1176,84.3,84.3,EUR,No Exception
+PO-202600798,Baltic Steel Works,Cable Assemblies,2026-07-08,2026-07-31,2026-07-31,1741,1741,62.38,62.38,EUR,No Exception
+PO-202600799,Nordic Parts Supply,Connectors,2026-05-30,2026-06-21,2026-06-21,1618,1618,47.89,47.89,EUR,No Exception
+PO-202600800,Nordwind Logistik GmbH,Sensor Units,2026-06-27,2026-07-21,2026-07-21,863,863,2.52,3.02,EUR,Price Variance
