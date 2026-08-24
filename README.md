@@ -64,7 +64,6 @@ python3 data/generate_synthetic_data.py --rows 800 --anomaly-rate 0.18 --out dat
 - [x] Rule logic validated: 148/148 injected exceptions correctly detected, 0 false positives, 0 false negatives
 - [x] Architecture diagram
 - [x] n8n workflow exported (webhook redacted for public repo safety)
-- [ ] Demo recording
 
 ## Known issue I solved
 The HTTP Request node that posts to Slack replaces the item's `$json` with Slack's
